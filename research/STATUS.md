@@ -2,6 +2,10 @@
 
 ## 当前进度
 
+11 月 29 日追加批次 v2 共 24 道 AI 候选。新增两道双证据题，两个必要组成部分分别锚定到不同原文区间，沿用父题事实组。新增两道语料无答案题，分别询问部署区域及镜像摘要，保存五份 active 语料的搜索计数、哈希及相邻段落判断。具体语料和判定限于该版本。暂分开发 21、测试 3，尚待独立复核。见 [校验快照](next-dataset-20261129-v2/validation.json)。前一提交 b9f4805 的两条远端 CI 因 pytest 无法导入 scripts 失败，本次在测试入口添加项目根目录。
+
+## 上一批次
+
 - 新候选已扩展为 20 题、五份文档各 4 题，带参考答案、必要事实、原文区间和逐题旧题重叠审阅。17 个候选相关组，暂分 dev 17/test 3；3 道新题保守连到旧组。仍为 AI 候选，缺多证据/已核实无答案类型及独立审阅，不构成正式测试集。见 [数据说明](next-dataset-20261129/README.md)。
 - 新增候选校验入口：`python scripts/validate_candidate_batch.py --batch research/next-dataset-20261129`，核对 active 源哈希/区间、候选副本、完整旧题图和分组重算。审阅顺序预先记录，但不声称恢复旧 pilot 盲化。
 - 已重放旧 pilot，与锁定 dev-replay JSON 完全一致；QA、累计复标、pilot 六份产物及生成前 LOCK 完整性通过，见 `results/audits/2026-11-29/integrity-and-replay.json`。本轮付费调用 0。

@@ -49,16 +49,33 @@ def validate_batch(directory, root=ROOT):
         if not row["required_facts"] or any(not isinstance(f, str) or not f.strip()
                                              for f in row["required_facts"]):
             raise ValueError("Necessary facts required")
-        if row["corpus_supported"] is not True or row["expected_behavior"] not in {"answer", "correction"}:
-            raise ValueError("Only evidence-backed answer/correction candidates are supported")
+        unsupported = row["question_type"] == "unanswerable"
+        if unsupported:
+            if row["corpus_supported"] is not False or row["expected_behavior"] != "refusal":
+                raise ValueError("Unsupported questions require explicit refusal labels")
+            audit = row["absence_audit"]
+            if set(audit["corpus_sha256"]) != allowed or not audit["terms"] or not audit["finding"]:
+                raise ValueError("Missing full-corpus absence audit")
+            for path in allowed:
+                raw = (root / path).read_bytes()
+                if hashlib.sha256(raw).hexdigest() != audit["corpus_sha256"][path]:
+                    raise ValueError("Changed absence audit source")
+                for term in audit["terms"]:
+                    if raw.decode("utf-8").casefold().count(term.casefold()) != audit["counts"][path][term]:
+                        raise ValueError("Absence audit search count mismatch")
+        elif row["corpus_supported"] is not True or row["expected_behavior"] not in {"answer", "correction"}:
+            raise ValueError("Evidence-backed candidates require answer or correction")
+        legacy_parents = [qid for qid in row["parent_question_ids"] if qid in legacy_ids]
         overlap = row["legacy_overlap_review"]
         if (set(overlap["compared_question_ids"]) != legacy_ids
-                or overlap["linked_question_ids"] != row["parent_question_ids"]
+                or overlap["linked_question_ids"] != legacy_parents
                 or not overlap["rationale"].strip()):
             raise ValueError("Incomplete legacy overlap review")
         groups = row["evidence_groups"]
-        if not groups or any(not group for group in groups):
+        if bool(groups) == unsupported or any(not group for group in groups):
             raise ValueError("Nonempty necessary evidence groups required")
+        if row["question_type"] == "multi_evidence" and len(groups) < 2:
+            raise ValueError("Multiple necessary evidence groups required")
         documents = set()
         for group in groups:
             for evidence in group:
@@ -92,7 +109,9 @@ def validate_batch(directory, root=ROOT):
         "prospective_review_order": order,
         "limitations": ["Semantic correctness and independence are not certified by this validator.",
                         "Review order is prospective; it does not prove past randomization or blinding.",
-                        "No unsupported or multi-evidence candidates in this batch."],
+                        *(["No unsupported or multi-evidence candidates in this batch."]
+                          if all(r["question_type"] not in {"unanswerable", "multi_evidence"}
+                                 for r in candidates) else [])],
         "input_sha256": {name: hashlib.sha256((directory / name).read_bytes()).hexdigest()
                          for name in ("candidates.jsonl", "group-input.jsonl", "provisional-groups.json")},
     }

@@ -1,0 +1,385 @@
+{
+  "status": "provisional_not_evaluation_frozen",
+  "source_sha256": "4e462e59f2621bcab90d6b4e6eba902dcf73a0f51c684a716caf784888d67d15",
+  "limitation": "Declared links only; semantic completeness and exposure require review. Do not rename questions or change membership to obtain a preferred split.",
+  "records": [
+    {
+      "question_id": "next001",
+      "group_id": "facts-d696cf8027083493c9119b282d19cef2449702e15e3986d0eeb073d180375ed1",
+      "previously_exposed": false,
+      "group_previously_exposed": false,
+      "split": "dev"
+    },
+    {
+      "question_id": "next002",
+      "group_id": "facts-d696cf8027083493c9119b282d19cef2449702e15e3986d0eeb073d180375ed1",
+      "previously_exposed": false,
+      "group_previously_exposed": false,
+      "split": "dev"
+    },
+    {
+      "question_id": "next003",
+      "group_id": "facts-b0ff6c7b31278c3056e8dd393f77c1719bb0bcb5b2c8510dd3b5b700df019a36",
+      "previously_exposed": false,
+      "group_previously_exposed": false,
+      "split": "dev"
+    },
+    {
+      "question_id": "next004",
+      "group_id": "facts-3db143aa0c8c04b18cefb4c53d97cfe79393d53777d484926fdba27e1719e870",
+      "previously_exposed": false,
+      "group_previously_exposed": false,
+      "split": "test"
+    },
+    {
+      "question_id": "next005",
+      "group_id": "facts-f44d329d51f024b113d2159c1456747627dea7b74fef2b6849be26d64699a850",
+      "previously_exposed": false,
+      "group_previously_exposed": false,
+      "split": "dev"
+    },
+    {
+      "question_id": "next006",
+      "group_id": "facts-7ed252db549dc34421ab9f7eaf3739258b9a6fdffe6770c0a415b88ee8876a0b",
+      "previously_exposed": false,
+      "group_previously_exposed": false,
+      "split": "dev"
+    },
+    {
+      "question_id": "next007",
+      "group_id": "facts-f44d329d51f024b113d2159c1456747627dea7b74fef2b6849be26d64699a850",
+      "previously_exposed": false,
+      "group_previously_exposed": false,
+      "split": "dev"
+    },
+    {
+      "question_id": "next008",
+      "group_id": "facts-26b1a8e0d76a62bd42fb772702c41818e475e7228b09cab2e14487e8cd09973f",
+      "previously_exposed": false,
+      "group_previously_exposed": false,
+      "split": "dev"
+    },
+    {
+      "question_id": "next009",
+      "group_id": "facts-b63d34025666b51002bdce8e48fa7b19523dd7c1bf9d83b6da26b5027bfef834",
+      "previously_exposed": false,
+      "group_previously_exposed": false,
+      "split": "dev"
+    },
+    {
+      "question_id": "next010",
+      "group_id": "facts-2be9e2b34ee255cb4f736d7cbf0d7da91402c4b407d92e7897109779543e4db4",
+      "previously_exposed": false,
+      "group_previously_exposed": false,
+      "split": "test"
+    },
+    {
+      "question_id": "next011",
+      "group_id": "facts-05824250887ca9fa2bd6ba9996a4325aaf0c4535b0def2d382523b3ad95d7375",
+      "previously_exposed": false,
+      "group_previously_exposed": false,
+      "split": "dev"
+    },
+    {
+      "question_id": "next012",
+      "group_id": "facts-b63d34025666b51002bdce8e48fa7b19523dd7c1bf9d83b6da26b5027bfef834",
+      "previously_exposed": false,
+      "group_previously_exposed": false,
+      "split": "dev"
+    },
+    {
+      "question_id": "next013",
+      "group_id": "facts-0dc37ed479ea18dce8e0d37577769b3aea749be874484389b3e64c75204cbbcd",
+      "previously_exposed": false,
+      "group_previously_exposed": false,
+      "split": "dev"
+    },
+    {
+      "question_id": "next014",
+      "group_id": "facts-badfdb92008274c5d8e1e7120efa8988458a04869bc71cd13c5d2d82531691df",
+      "previously_exposed": false,
+      "group_previously_exposed": false,
+      "split": "dev"
+    },
+    {
+      "question_id": "next015",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": false,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "next016",
+      "group_id": "facts-90b711ba9739d99e77db9a8cae096c45cfcaf38fb48e6be398e402f7b004787b",
+      "previously_exposed": false,
+      "group_previously_exposed": false,
+      "split": "dev"
+    },
+    {
+      "question_id": "next017",
+      "group_id": "facts-088acfe9880be5e6907b2e0f28489d4ce8289d90fd1fdb4eed06da6b90277a83",
+      "previously_exposed": false,
+      "group_previously_exposed": false,
+      "split": "test"
+    },
+    {
+      "question_id": "next018",
+      "group_id": "facts-531c36c9d7d5de7b8a0c433f73623ea5b0ec093a2b79bdd3e4987978873a8f32",
+      "previously_exposed": false,
+      "group_previously_exposed": false,
+      "split": "dev"
+    },
+    {
+      "question_id": "next019",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": false,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "next020",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": false,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "next021",
+      "group_id": "facts-f44d329d51f024b113d2159c1456747627dea7b74fef2b6849be26d64699a850",
+      "previously_exposed": false,
+      "group_previously_exposed": false,
+      "split": "dev"
+    },
+    {
+      "question_id": "next022",
+      "group_id": "facts-b63d34025666b51002bdce8e48fa7b19523dd7c1bf9d83b6da26b5027bfef834",
+      "previously_exposed": false,
+      "group_previously_exposed": false,
+      "split": "dev"
+    },
+    {
+      "question_id": "next023",
+      "group_id": "facts-409ad8a19b69be33d5be803a740f9425bfb81f520e42fa97bc4121ac12e9f835",
+      "previously_exposed": false,
+      "group_previously_exposed": false,
+      "split": "dev"
+    },
+    {
+      "question_id": "next024",
+      "group_id": "facts-8b0457698f89c0f33e8b1e7a32f1fa59b566e8fed5bb4d8a84fa2fe6e66df2bc",
+      "previously_exposed": false,
+      "group_previously_exposed": false,
+      "split": "dev"
+    },
+    {
+      "question_id": "q001",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q002",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q003",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q004",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q005",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q006",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q007",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q008",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q009",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q010",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q011",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q012",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q013",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q014",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q015",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q016",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q017",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q018",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q019",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q020",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q021",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q022",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q023",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q024",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q025",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q026",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q027",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q028",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q029",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    },
+    {
+      "question_id": "q030",
+      "group_id": "legacy-exposed-30",
+      "previously_exposed": true,
+      "group_previously_exposed": true,
+      "split": "dev"
+    }
+  ]
+}

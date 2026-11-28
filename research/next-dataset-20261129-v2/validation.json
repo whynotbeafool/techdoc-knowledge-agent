@@ -1,0 +1,57 @@
+{
+  "status": "structurally_valid_AI_candidates_not_formal_evaluation",
+  "candidate_count": 24,
+  "candidate_group_count": 17,
+  "candidate_split_counts": {
+    "dev": 21,
+    "test": 3
+  },
+  "candidate_source_counts": {
+    "data/corpus/canonical/autonomous_driving_survey/v1.txt": 4,
+    "data/corpus/canonical/fastapi_first_steps/v1.txt": 5,
+    "data/corpus/canonical/kubernetes_overview/v1.txt": 5,
+    "data/corpus/canonical/pep8/v2.txt": 4,
+    "data/corpus/canonical/rag_paper/v1.txt": 4
+  },
+  "legacy_linked_candidates": [
+    "next015",
+    "next019",
+    "next020"
+  ],
+  "prospective_review_order_seed": 20261129,
+  "prospective_review_order": [
+    "next007",
+    "next012",
+    "next017",
+    "next009",
+    "next016",
+    "next005",
+    "next023",
+    "next015",
+    "next018",
+    "next003",
+    "next008",
+    "next019",
+    "next024",
+    "next011",
+    "next004",
+    "next020",
+    "next021",
+    "next013",
+    "next002",
+    "next006",
+    "next010",
+    "next022",
+    "next014",
+    "next001"
+  ],
+  "limitations": [
+    "Semantic correctness and independence are not certified by this validator.",
+    "Review order is prospective; it does not prove past randomization or blinding."
+  ],
+  "input_sha256": {
+    "candidates.jsonl": "b78a7373e9ad80464048e7be2115daa8a6ae0f48d2b9db64a756629c8b2e047f",
+    "group-input.jsonl": "4e462e59f2621bcab90d6b4e6eba902dcf73a0f51c684a716caf784888d67d15",
+    "provisional-groups.json": "82551e81081fd78c600ea74abd82be40cc9a452f4de6274a4eecf80b7d3db311"
+  }
+}

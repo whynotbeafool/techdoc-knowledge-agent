@@ -45,3 +45,5 @@
 /backend/app/evaluation/deepseek_transport.py text eol=lf
 /research/next-dataset-20261004/** text eol=lf
 /research/next-dataset-20261129/** text eol=lf
+
+/research/next-dataset-20261129-v2/** text eol=lf
