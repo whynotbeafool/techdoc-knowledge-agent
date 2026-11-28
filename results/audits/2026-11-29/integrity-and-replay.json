@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-29",
+  "pilot_replay_exact_json_equality": true,
+  "remote_calls": 0,
+  "verified_sha256": {
+    "results/selective/deepseek-pilot-20261004/cache-01.jsonl": "56858a439d6ce86543261e002888847ea5f975e3eac5493177dea3af7cdb1a78",
+    "results/selective/deepseek-pilot-20261004/cache-30.jsonl": "f4fed8081c778b0d6fddf0429cd28cbd6e7864a1b600d567519c896c9e390c32",
+    "results/selective/deepseek-pilot-20261004/dev-replay.json": "968552f529ac78e67bd60f145e1f950ee70025f4b888c395f7ea970d12e0bcf6",
+    "results/selective/deepseek-pilot-20261004/response-review.jsonl": "5540f52111c7a56df6bd9553f6460cc977f498bf8ff9ea62bbe58c54564bde21",
+    "results/selective/deepseek-pilot-20261004/run-manifest.json": "5fbbdcdf8e501227da1709feaebfa1e3e4eb4560255b57d8b8d8b2f6cbbea587",
+    "results/selective/deepseek-pilot-20261004/run-summary.json": "22d23f0731a225ce7617b61103cd027d7d0be90d4ef70199b0e7ab617ed068e7",
+    "data/eval/qa.jsonl": "21eb2747289309cb5c17fe0ea5b85744220b246a80f7b0314d430d72f847b975",
+    "data/eval/reannotation.jsonl": "52a178037200f189c45b4df891c6920a8f516b82817ba157d9a540383d4befbd"
+  },
+  "pre_generation_lock_verified": true
+}

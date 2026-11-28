@@ -1,5 +1,7 @@
 # TechDocKnowledgeAgent — 项目上下文
 
+最新状态入口：`research/STATUS.md`（2026-11-29）。下文阶段数字保留为历史记录；目前真实 30 题 pilot 已完成，新 20 题仍为候选，未有正式 heldout 策略优势结论。研究报告与可用陈述见 `research/REPORT.md`、`research/CLAIMS.md`。
+
 给任何一台机器上的 Claude Code 看的交接说明。**开始改动之前先读完这份文件。**
 
 ## 这个项目是什么
