@@ -35,3 +35,4 @@ jobs:
           python scripts/validate_eval.py
           python scripts/check_locked_reannotation.py --packet data/eval/reannotation-20260923/input --output-dir data/eval/reannotation-20260923
           python scripts/validate_candidate_batch.py --batch research/next-dataset-20261129-v2
+          python scripts/check_reviewed_batch.py

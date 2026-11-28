@@ -1,0 +1,24 @@
+{"question_id":"next001","answerable":true,"canonical":"pep8/v2","line_ranges":"379-385","necessary_facts":"依次为标准库、相关第三方包、本地应用或库，各组之间空一行。"}
+{"question_id":"next002","answerable":true,"canonical":"pep8/v2","line_ranges":"379-385","necessary_facts":"依次列标准库、相关第三方包、本地应用或库，组间空一行。"}
+{"question_id":"next003","answerable":true,"canonical":"pep8/v2","line_ranges":"446-451","necessary_facts":"文档字符串在前，随后是 from __future__ 导入，再写模块级双下划线名称，最后才是其余导入。"}
+{"question_id":"next004","answerable":true,"canonical":"pep8/v2","line_ranges":"474-478","necessary_facts":"普通字符串可用任一种，保持习惯一致。字符串含一种引号时用另一种定界，减少反斜杠。"}
+{"question_id":"next005","answerable":true,"canonical":"kubernetes_overview/v1","line_ranges":"58-61","necessary_facts":"声明每个容器所需 CPU 和内存，以便安排到合适节点并充分利用资源。"}
+{"question_id":"next006","answerable":true,"canonical":"kubernetes_overview/v1","line_ranges":"50-52","necessary_facts":"支持自动挂载选定的存储系统，本地存储与公有云都是示例。"}
+{"question_id":"next007","answerable":true,"canonical":"kubernetes_overview/v1","line_ranges":"74-75","necessary_facts":"给 Pod 和 Service 分配 IPv4、IPv6 地址。"}
+{"question_id":"next008","answerable":true,"canonical":"kubernetes_overview/v1","line_ranges":"143-150","necessary_facts":"每台虚拟机有自己的操作系统；容器的隔离允许多个应用共享操作系统。"}
+{"question_id":"next009","answerable":true,"canonical":"fastapi_first_steps/v1","line_ranges":"233-235","necessary_facts":"直接继承 Starlette，可使用其全部功能。"}
+{"question_id":"next010","answerable":true,"canonical":"fastapi_first_steps/v1","line_ranges":"170-180","necessary_facts":"entrypoint 为 backend.main:app，对应 from backend.main import app。"}
+{"question_id":"next011","answerable":true,"canonical":"fastapi_first_steps/v1","line_ranges":"298-302,346-350","necessary_facts":"PUT 按惯例用于更新数据，FastAPI 不强制其含义，开发者可以自行选择操作用途。"}
+{"question_id":"next012","answerable":true,"canonical":"fastapi_first_steps/v1","line_ranges":"312-315","necessary_facts":"处理针对根路径 / 的 HTTP GET 请求。"}
+{"question_id":"next013","answerable":true,"canonical":"rag_paper/v1","line_ranges":"219-220","necessary_facts":"2018 年 12 月的 Wikipedia 快照，文章切成互不重叠的 100 词片段，共约 2100 万文档。"}
+{"question_id":"next014","answerable":true,"canonical":"rag_paper/v1","line_ranges":"221-222","necessary_facts":"FAISS，Hierarchical Navigable Small World（HNSW）近似。"}
+{"question_id":"next015","answerable":true,"canonical":"rag_paper/v1","line_ranges":"193-196","necessary_facts":"微调 BERTq 查询编码器和 BART 生成器，固定 BERTd 文档编码器与文档索引。"}
+{"question_id":"next016","answerable":true,"canonical":"rag_paper/v1","line_ranges":"222-224","necessary_facts":"训练考虑 5、10，测试按开发集选择 k。"}
+{"question_id":"next017","answerable":true,"canonical":"autonomous_driving_survey/v1","line_ranges":"487-490","necessary_facts":"参数初始化、交通仿真、传感器仿真、车辆动力学仿真。"}
+{"question_id":"next018","answerable":true,"canonical":"autonomous_driving_survey/v1","line_ranges":"648-650","necessary_facts":"传感器读数、目标位置、相应未来驾驶轨迹。"}
+{"question_id":"next019","answerable":true,"canonical":"autonomous_driving_survey/v1","line_ranges":"665-670","necessary_facts":"转入转弯车道可早并或晚并，两者均可能有效，轨迹距离只以记录到的选择为参照，会惩罚另一种。"}
+{"question_id":"next020","answerable":true,"canonical":"autonomous_driving_survey/v1","line_ranges":"679-683","necessary_facts":"开环改进不足以确证闭环驾驶改善。有条件且适用时宜开展真实感强的闭环基准评估。"}
+{"question_id":"next021","answerable":true,"canonical":"kubernetes_overview/v1","line_ranges":"58-61,74-75","necessary_facts":"按每个容器的 CPU 与内存需求放置；双栈向 Pod 与 Service 分配 IPv4 和 IPv6 地址。"}
+{"question_id":"next022","answerable":true,"canonical":"fastapi_first_steps/v1","line_ranges":"233-235,312-315","necessary_facts":"直接继承 Starlette；装饰器让紧随其后的函数处理根路径 / 上的 GET 请求。"}
+{"question_id":"next023","answerable":false,"canonical":"fastapi_first_steps/v1","line_ranges":"201-219","absence_reason":"示例给出云服务、成功状态和应用 URL，没有具体区域或可唯一推导区域的标识。"}
+{"question_id":"next024","answerable":false,"canonical":"kubernetes_overview/v1","line_ranges":"157-164","absence_reason":"原文举出镜像不可变便于回滚的性质，没有指明任何示例镜像或 SHA-256 摘要。"}

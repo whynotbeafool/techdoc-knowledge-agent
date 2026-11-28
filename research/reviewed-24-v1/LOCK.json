@@ -1,0 +1,21 @@
+{
+  "batch_id": "reviewed-24-v1",
+  "source_commit": "e31261f33dc52346c3fc6bd0ec0c0bcb6347e70c",
+  "scope": "AI-reviewed dataset and grouped split",
+  "sha256": {
+    "research/reviewed-24-v1/questions.jsonl": "d1f64efeb4e82765eba76a7a70fa0f691d22c580f9eac4e09a6b2ea78ed4edf6",
+    "research/reviewed-24-v1/README.md": "07a066ff533eb1759e8d4ddde65afa2e396ee5d77ca44a042e7b73d5ae4792fb",
+    "research/reviewed-24-v1/split.json": "74d3e4d11f47eb9e2fb6bf70b9fd3346796234d5438a855f6f1eb136f6d0663a",
+    "research/review-24-findings.md": "636b010d90b63e95138bd0062b72620f7ad548947af4e08719292fc4c54e274c",
+    "research/review-24-independent.jsonl": "431b1c1925299ef3f47481fc3ce54c5bdfc93c8c6388cdab4c0d4a46ff8b5f1e",
+    "research/next-dataset-20261129-v2/candidates.jsonl": "b78a7373e9ad80464048e7be2115daa8a6ae0f48d2b9db64a756629c8b2e047f",
+    "research/next-dataset-20261129-v2/group-input.jsonl": "4e462e59f2621bcab90d6b4e6eba902dcf73a0f51c684a716caf784888d67d15",
+    "research/next-dataset-20261129-v2/provisional-groups.json": "82551e81081fd78c600ea74abd82be40cc9a452f4de6274a4eecf80b7d3db311",
+    "research/next-dataset-20261129-v2/validation.json": "91a6998023d54bdd0731f749a8baa1fa508f2858349d566462589631fa44cdbf",
+    "data/corpus/canonical/rag_paper/v1.txt": "83e663b687893f552ab75710cc7748dc6c0d2b3697c4b669a9f1903497c86a4f",
+    "data/corpus/canonical/autonomous_driving_survey/v1.txt": "96906840430aba16dfc784b7b947715127396f7f3d07067d119b3633778a49f8",
+    "data/corpus/canonical/fastapi_first_steps/v1.txt": "6e909cc5cf438740cdc71dad49b8e2a513865a9c9c609b1944fe3de080ea081c",
+    "data/corpus/canonical/kubernetes_overview/v1.txt": "4caf1cd3bfe590d9eb75d513d2024081338dc48523f81f9e06e3208e749f3c8c",
+    "data/corpus/canonical/pep8/v2.txt": "5398fae01e6df3757181e63c79f12749336c89c7ca5728534174109e243a8833"
+  }
+}
