@@ -1,0 +1,20 @@
+{
+  "config": {
+    "provider": "deepseek",
+    "requested_model": "deepseek-flash",
+    "endpoint": "https://api.deepseek.com",
+    "approval_reference": "user-approved-reviewed-dev-21-CNY0.30",
+    "max_calls": 21,
+    "tokenizer_id": "deepseek-recipe/8cadfede7063c896b944e7bae05daa3549ae97ea/v41/81f64d1248a68ce3663e07ab3ee48b851e5df0e32d27cb98e4c9a268151e8d99",
+    "max_input_tokens": 4096,
+    "max_output_tokens": 512,
+    "temperature": 0.2,
+    "thinking": "disabled",
+    "currency": "CNY",
+    "input_price_per_million": "2",
+    "output_price_per_million": "8",
+    "cost_limit": "0.30",
+    "price_reference": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/ 2026-11-29"
+  },
+  "lock_sha256": "94417fd4957af66d0c1522013975ef557ab8985cb3f61a733219724f40e9f928"
+}

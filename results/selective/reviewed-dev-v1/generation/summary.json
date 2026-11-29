@@ -1,0 +1,70 @@
+{
+  "actual_calls": 21,
+  "finish_reasons": {
+    "stop": 21
+  },
+  "input_tokens": 23226,
+  "output_tokens": 1308,
+  "cost_cny_estimate": "0.056916",
+  "behavior_counts": {
+    "refusal": 12,
+    "answer": 7,
+    "correction": 1,
+    "partial": 1
+  },
+  "baseline": {
+    "schema_version": "selective-semantic-v1",
+    "n": 21,
+    "scope": "Requires supplied semantic judgments; no automatic correctness claims",
+    "metrics": {
+      "answer_coverage": {
+        "numerator": 9,
+        "denominator": 21,
+        "missing_label_rows": 0,
+        "value": 0.42857142857142855
+      },
+      "selective_risk": {
+        "numerator": 1,
+        "denominator": 9,
+        "missing_label_rows": 0,
+        "value": 0.1111111111111111
+      },
+      "unsupported_answer_rate": {
+        "numerator": 0,
+        "denominator": 21,
+        "missing_label_rows": 0,
+        "value": 0.0
+      },
+      "end_to_end_valid_response_rate": {
+        "numerator": 8,
+        "denominator": 19,
+        "missing_label_rows": 0,
+        "value": 0.42105263157894735
+      },
+      "false_refusal_rate": {
+        "numerator": 0,
+        "denominator": 8,
+        "missing_label_rows": 0,
+        "value": 0.0
+      },
+      "system_error_rate": {
+        "numerator": 0,
+        "denominator": 21,
+        "missing_label_rows": 0,
+        "value": 0.0
+      }
+    }
+  },
+  "selection": {
+    "B": {
+      "0.5": "infeasible",
+      "0.25": "selected_on_dev",
+      "0.75": "infeasible"
+    },
+    "C": {
+      "0.5": "infeasible",
+      "0.25": "selected_on_dev",
+      "0.75": "infeasible"
+    }
+  }
+}
