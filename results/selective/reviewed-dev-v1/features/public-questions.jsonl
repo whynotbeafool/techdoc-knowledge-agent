@@ -1,0 +1,21 @@
+{"question_id": "next001", "question": "PEP 8 要求导入语句分为哪三组，组与组之间如何分隔？"}
+{"question_id": "next002", "question": "按 PEP 8，标准库、第三方库和本地应用的 imports 应如何排列及分组？"}
+{"question_id": "next003", "question": "PEP 8 中模块级 __all__、__version__ 应放在文档字符串和 imports 的什么位置？__future__ 有何例外？"}
+{"question_id": "next005", "question": "Kubernetes 自动装箱需要用户声明哪两类资源需求，目的是什么？"}
+{"question_id": "next006", "question": "Kubernetes 存储编排只能挂载公有云存储，不能挂载本地存储吗？"}
+{"question_id": "next007", "question": "Kubernetes 双栈会给哪两类对象分配哪些版本的 IP 地址？"}
+{"question_id": "next008", "question": "Kubernetes 概述中，虚拟机与容器的操作系统共享方式有何区别？"}
+{"question_id": "next009", "question": "FastAPI 类直接继承哪个类，这意味着可以使用什么功能？"}
+{"question_id": "next011", "question": "FastAPI 是否强制 PUT 只能用于更新数据？请区分惯例和框架约束。"}
+{"question_id": "next012", "question": "@app.get(\"/\") 把紧随其后的函数绑定到什么路径和请求方法？"}
+{"question_id": "next013", "question": "RAG 实验使用哪个月份的 Wikipedia 快照，如何切分，约有多少文档？"}
+{"question_id": "next014", "question": "RAG 用哪个库及哪种近似构建 MIPS 索引？"}
+{"question_id": "next015", "question": "RAG 训练时哪些编码器和生成器会更新，哪些保持固定？"}
+{"question_id": "next016", "question": "RAG 训练时考虑哪些 top-k 数值，测试 k 根据什么数据选择？"}
+{"question_id": "next018", "question": "综述中的离线驾驶评估数据集需要包含哪三类数据？"}
+{"question_id": "next019", "question": "为什么开环轨迹误差可能惩罚有效的变道行为？"}
+{"question_id": "next020", "question": "开环结果变好是否足以确证闭环驾驶改善，综述建议怎样评估？"}
+{"question_id": "next021", "question": "在 Kubernetes 规划工作负载时，自动装箱依据哪些资源需求放置容器？双栈支持又能为哪些对象分配哪两类地址？"}
+{"question_id": "next022", "question": "开发者排查 FastAPI 路由时，要分别确认框架基类和处理函数：FastAPI 继承谁，@app.get(\"/\") 会匹配哪种请求？"}
+{"question_id": "next023", "question": "First Steps 中展示的 fastapi deploy 示例实际部署到了哪个云区域？请给出该次部署的 region code。"}
+{"question_id": "next024", "question": "Kubernetes 概述提到镜像不可变性。请根据该段给出镜像的完整 SHA-256 digest；资料不足时说明。"}

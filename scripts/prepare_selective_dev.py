@@ -25,26 +25,43 @@ def write_jsonl(path, rows):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", required=True, type=Path)
+    parser.add_argument("--dataset", choices=["legacy-30", "reviewed-24-v1"], default="legacy-30")
     args = parser.parse_args()
     if args.output_dir.exists():
         raise ValueError("Use a new output directory")
-    qa_path = ROOT / "data/eval/qa.jsonl"
-    identity = verify_frozen_qa(qa_path)
-    # Explicit projection: gold/answers/status must never be forwarded to runtime features.
-    public = [
-        {"question_id": r["question_id"], "question": r["question"]}
-        for r in map(json.loads, qa_path.read_text(encoding="utf-8").splitlines())
-    ]
-    split = [
-        {
-            "question_id": r["question_id"],
-            "group_id": "legacy-exposed-30",
-            "split": "dev",
-            "previously_exposed": True,
-            "group_previously_exposed": True,
-        }
-        for r in public
-    ]
+    if args.dataset == "reviewed-24-v1":
+        from check_reviewed_batch import DIRECTORY
+        from check_reviewed_batch import main as verify_reviewed
+
+        verify_reviewed()
+        assignment = json.loads((DIRECTORY / "split.json").read_text(encoding="utf-8"))
+        questions = [json.loads(line) for line in (DIRECTORY / "questions.jsonl")
+                     .read_text(encoding="utf-8").splitlines()]
+        ids = {r["question_id"] for r in questions}
+        split = [r for r in assignment if r["split"] == "dev" and r["question_id"] in ids]
+        dev_ids = {r["question_id"] for r in split}
+        public = [{key: r[key] for key in ("question_id", "question")}
+                  for r in questions if r["question_id"] in dev_ids]
+        identity = {"dataset": args.dataset,
+                    "lock_sha256": hashlib.sha256((DIRECTORY / "LOCK.json").read_bytes()).hexdigest()}
+    else:
+        qa_path = ROOT / "data/eval/qa.jsonl"
+        identity = verify_frozen_qa(qa_path)
+        # Explicit projection: gold/answers/status must never be forwarded to runtime features.
+        public = [
+            {"question_id": r["question_id"], "question": r["question"]}
+            for r in map(json.loads, qa_path.read_text(encoding="utf-8").splitlines())
+        ]
+        split = [
+            {
+                "question_id": r["question_id"],
+                "group_id": "legacy-exposed-30",
+                "split": "dev",
+                "previously_exposed": True,
+                "group_previously_exposed": True,
+            }
+            for r in public
+        ]
     validate_group_split(split, enforce_assignment=True)
     chunks = []
     corpus = ROOT / "data/corpus"

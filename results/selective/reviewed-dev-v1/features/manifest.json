@@ -1,0 +1,53 @@
+{
+  "protocol_version": "selective-v0.2-dev",
+  "status": "features_only_no_generation",
+  "qa_identity": {
+    "dataset": "reviewed-24-v1",
+    "lock_sha256": "a02abd1265aa09a7d64b28dff32b48a58ba59b2a0a80902d384bcb24e9d4e936"
+  },
+  "question_n": 21,
+  "chunk_n": 379,
+  "corpus": [
+    {
+      "document_id": "rag_paper",
+      "revision": "v1",
+      "text_hash": "sha256:83e663b687893f552ab75710cc7748dc6c0d2b3697c4b669a9f1903497c86a4f"
+    },
+    {
+      "document_id": "autonomous_driving_survey",
+      "revision": "v1",
+      "text_hash": "sha256:96906840430aba16dfc784b7b947715127396f7f3d07067d119b3633778a49f8"
+    },
+    {
+      "document_id": "fastapi_first_steps",
+      "revision": "v1",
+      "text_hash": "sha256:6e909cc5cf438740cdc71dad49b8e2a513865a9c9c609b1944fe3de080ea081c"
+    },
+    {
+      "document_id": "kubernetes_overview",
+      "revision": "v1",
+      "text_hash": "sha256:4caf1cd3bfe590d9eb75d513d2024081338dc48523f81f9e06e3208e749f3c8c"
+    },
+    {
+      "document_id": "pep8",
+      "revision": "v2",
+      "text_hash": "sha256:5398fae01e6df3757181e63c79f12749336c89c7ca5728534174109e243a8833"
+    }
+  ],
+  "method": "bm25",
+  "top_k": 5,
+  "chunk_size": 800,
+  "generator_calls": 0,
+  "semantic_labels": 0,
+  "selected_thresholds": null,
+  "note": "Exposed development data only. Feature values are not answer coverage or risk.",
+  "sha256": {
+    "public-questions.jsonl": "493b298828f762f3f1bc95166841027e9535cbfd412de849d043a2e3321f375b",
+    "runtime-features.jsonl": "c383ffec1cce3602f6772f4f19e8e4e47f5988086d48dc8ed1e42c25c823cbb4",
+    "split.jsonl": "0353e4f2d67f9529f097b967631ea6bab3028df41f9e425660d5a9ceb90f08fb"
+  },
+  "implementation_sha256": {
+    "scripts/prepare_selective_dev.py": "2aa6acea29c0909d71342ddc96a256e3f5ccef03eb762760c578136c632e520b",
+    "backend/app/rag/gating.py": "6477760172b5b32aab46999c4ffc69f4175570740b121d6f42d12aa58f69d61e"
+  }
+}

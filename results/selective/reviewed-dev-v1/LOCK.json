@@ -1,0 +1,18 @@
+{
+  "phase": "pre_generation",
+  "approved_calls": 21,
+  "cost_limit_cny": "0.30",
+  "sha256": {
+    "results/selective/reviewed-dev-v1/context-review.jsonl": "78afdfd3f3409a7c788784ea2a38a6cfad991f8c5cd1d6c838b1c61d495a131e",
+    "results/selective/reviewed-dev-v1/tokens.jsonl": "4429fa54ed422c6fe2da5b0d88b566edaad1cfcca89e73d6aa45ec397a32fdf7",
+    "results/selective/reviewed-dev-v1/features/manifest.json": "cd0cefdc075a0a992054d136d8580f44b2e4e14d7033164e6647b21d003bdd6f",
+    "results/selective/reviewed-dev-v1/features/public-questions.jsonl": "493b298828f762f3f1bc95166841027e9535cbfd412de849d043a2e3321f375b",
+    "results/selective/reviewed-dev-v1/features/runtime-features.jsonl": "c383ffec1cce3602f6772f4f19e8e4e47f5988086d48dc8ed1e42c25c823cbb4",
+    "results/selective/reviewed-dev-v1/features/split.jsonl": "0353e4f2d67f9529f097b967631ea6bab3028df41f9e425660d5a9ceb90f08fb",
+    "results/selective/reviewed-dev-v1/requests/context-review-tasks.jsonl": "27c8097963d924bf5057fd059c53f70b4004ca910c1af6d18faccf81df7b92bb",
+    "results/selective/reviewed-dev-v1/requests/manifest.json": "74d99fdd4165a5c49ff8e0ec925da3c9e3a6040b400b4c74a2445864058f3cf2",
+    "results/selective/reviewed-dev-v1/requests/requests.jsonl": "2336b166b9e2a514f2776736da0a660f07bc62b808cb919efad5ccb9cb86e2ec",
+    "results/selective/reviewed-dev-v1/requests/split.jsonl": "0353e4f2d67f9529f097b967631ea6bab3028df41f9e425660d5a9ceb90f08fb",
+    "research/reviewed-24-v1/LOCK.json": "a02abd1265aa09a7d64b28dff32b48a58ba59b2a0a80902d384bcb24e9d4e936"
+  }
+}
