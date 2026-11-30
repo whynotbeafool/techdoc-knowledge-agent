@@ -1,0 +1,1183 @@
+{
+  "dev_n": 21,
+  "corpus_supported_n": 19,
+  "corpus_unsupported_ids": [
+    "next023",
+    "next024"
+  ],
+  "new_generation_calls": 0,
+  "formal_test_questions_evaluated": 0,
+  "summary": {
+    "top5": {
+      "sufficient": 17,
+      "all_groups_touched": 16,
+      "all_groups_nonspace_covered": 14,
+      "gains": [],
+      "losses": [],
+      "still_insufficient": [
+        "next001",
+        "next018"
+      ],
+      "identical_messages": 21,
+      "tokens": {
+        "sum": 22682,
+        "min": 954,
+        "max": 1211
+      }
+    },
+    "neighbor5": {
+      "sufficient": 18,
+      "all_groups_touched": 17,
+      "all_groups_nonspace_covered": 16,
+      "gains": [
+        "next018"
+      ],
+      "losses": [],
+      "still_insufficient": [
+        "next001"
+      ],
+      "identical_messages": 0,
+      "tokens": {
+        "sum": 22889,
+        "min": 926,
+        "max": 1211
+      }
+    },
+    "top7": {
+      "sufficient": 19,
+      "all_groups_touched": 18,
+      "all_groups_nonspace_covered": 16,
+      "gains": [
+        "next001",
+        "next018"
+      ],
+      "losses": [],
+      "still_insufficient": [],
+      "identical_messages": 0,
+      "tokens": {
+        "sum": 30856,
+        "min": 1285,
+        "max": 1672
+      }
+    }
+  },
+  "by_question": {
+    "next001": {
+      "corpus_supported": true,
+      "arms": {
+        "top5": {
+          "sufficient": false,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [],
+                "best_nonspace_fraction": 0.0
+              }
+            ],
+            "complete_any": false,
+            "complete_nonspace": false
+          },
+          "same_messages_as_top5": true
+        },
+        "neighbor5": {
+          "sufficient": false,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [],
+                "best_nonspace_fraction": 0.0
+              }
+            ],
+            "complete_any": false,
+            "complete_nonspace": false
+          },
+          "same_messages_as_top5": false
+        },
+        "top7": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  7
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        }
+      }
+    },
+    "next002": {
+      "corpus_supported": true,
+      "arms": {
+        "top5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": true
+        },
+        "neighbor5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        },
+        "top7": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        }
+      }
+    },
+    "next003": {
+      "corpus_supported": true,
+      "arms": {
+        "top5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": true
+        },
+        "neighbor5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        },
+        "top7": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        }
+      }
+    },
+    "next005": {
+      "corpus_supported": true,
+      "arms": {
+        "top5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": true
+        },
+        "neighbor5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        },
+        "top7": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        }
+      }
+    },
+    "next006": {
+      "corpus_supported": true,
+      "arms": {
+        "top5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": true
+        },
+        "neighbor5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        },
+        "top7": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        }
+      }
+    },
+    "next007": {
+      "corpus_supported": true,
+      "arms": {
+        "top5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": true
+        },
+        "neighbor5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        },
+        "top7": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        }
+      }
+    },
+    "next008": {
+      "corpus_supported": true,
+      "arms": {
+        "top5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1,
+                  2
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": true
+        },
+        "neighbor5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1,
+                  2
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        },
+        "top7": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1,
+                  2
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        }
+      }
+    },
+    "next009": {
+      "corpus_supported": true,
+      "arms": {
+        "top5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": true
+        },
+        "neighbor5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        },
+        "top7": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        }
+      }
+    },
+    "next011": {
+      "corpus_supported": true,
+      "arms": {
+        "top5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  2
+                ],
+                "best_nonspace_fraction": 1.0
+              },
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 0.6440677966101694
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": false
+          },
+          "same_messages_as_top5": true
+        },
+        "neighbor5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  2
+                ],
+                "best_nonspace_fraction": 1.0
+              },
+              {
+                "contact_ranks": [
+                  1,
+                  4
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        },
+        "top7": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  2
+                ],
+                "best_nonspace_fraction": 1.0
+              },
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 0.6440677966101694
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": false
+          },
+          "same_messages_as_top5": false
+        }
+      }
+    },
+    "next012": {
+      "corpus_supported": true,
+      "arms": {
+        "top5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  3
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": true
+        },
+        "neighbor5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  3
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        },
+        "top7": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  3
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        }
+      }
+    },
+    "next013": {
+      "corpus_supported": true,
+      "arms": {
+        "top5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": true
+        },
+        "neighbor5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        },
+        "top7": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        }
+      }
+    },
+    "next014": {
+      "corpus_supported": true,
+      "arms": {
+        "top5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  3
+                ],
+                "best_nonspace_fraction": 0.6833333333333333
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": false
+          },
+          "same_messages_as_top5": true
+        },
+        "neighbor5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  3
+                ],
+                "best_nonspace_fraction": 0.6833333333333333
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": false
+          },
+          "same_messages_as_top5": false
+        },
+        "top7": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  3
+                ],
+                "best_nonspace_fraction": 0.6833333333333333
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": false
+          },
+          "same_messages_as_top5": false
+        }
+      }
+    },
+    "next015": {
+      "corpus_supported": true,
+      "arms": {
+        "top5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  2
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": true
+        },
+        "neighbor5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  2
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        },
+        "top7": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  2
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        }
+      }
+    },
+    "next016": {
+      "corpus_supported": true,
+      "arms": {
+        "top5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  3
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": true
+        },
+        "neighbor5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  3
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        },
+        "top7": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  3
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        }
+      }
+    },
+    "next018": {
+      "corpus_supported": true,
+      "arms": {
+        "top5": {
+          "sufficient": false,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [],
+                "best_nonspace_fraction": 0.0
+              }
+            ],
+            "complete_any": false,
+            "complete_nonspace": false
+          },
+          "same_messages_as_top5": true
+        },
+        "neighbor5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  5
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        },
+        "top7": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  6
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        }
+      }
+    },
+    "next019": {
+      "corpus_supported": true,
+      "arms": {
+        "top5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": true
+        },
+        "neighbor5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        },
+        "top7": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        }
+      }
+    },
+    "next020": {
+      "corpus_supported": true,
+      "arms": {
+        "top5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  3
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": true
+        },
+        "neighbor5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  3
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        },
+        "top7": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  3
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        }
+      }
+    },
+    "next021": {
+      "corpus_supported": true,
+      "arms": {
+        "top5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  2
+                ],
+                "best_nonspace_fraction": 1.0
+              },
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": true
+        },
+        "neighbor5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  2
+                ],
+                "best_nonspace_fraction": 1.0
+              },
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        },
+        "top7": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  2
+                ],
+                "best_nonspace_fraction": 1.0
+              },
+              {
+                "contact_ranks": [
+                  1
+                ],
+                "best_nonspace_fraction": 1.0
+              }
+            ],
+            "complete_any": true,
+            "complete_nonspace": true
+          },
+          "same_messages_as_top5": false
+        }
+      }
+    },
+    "next022": {
+      "corpus_supported": true,
+      "arms": {
+        "top5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  4
+                ],
+                "best_nonspace_fraction": 1.0
+              },
+              {
+                "contact_ranks": [],
+                "best_nonspace_fraction": 0.0
+              }
+            ],
+            "complete_any": false,
+            "complete_nonspace": false
+          },
+          "same_messages_as_top5": true
+        },
+        "neighbor5": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  5
+                ],
+                "best_nonspace_fraction": 1.0
+              },
+              {
+                "contact_ranks": [],
+                "best_nonspace_fraction": 0.0
+              }
+            ],
+            "complete_any": false,
+            "complete_nonspace": false
+          },
+          "same_messages_as_top5": false
+        },
+        "top7": {
+          "sufficient": true,
+          "coverage": {
+            "groups": [
+              {
+                "contact_ranks": [
+                  4
+                ],
+                "best_nonspace_fraction": 1.0
+              },
+              {
+                "contact_ranks": [],
+                "best_nonspace_fraction": 0.0
+              }
+            ],
+            "complete_any": false,
+            "complete_nonspace": false
+          },
+          "same_messages_as_top5": false
+        }
+      }
+    },
+    "next023": {
+      "corpus_supported": false,
+      "arms": {
+        "top5": {
+          "sufficient": false,
+          "coverage": {
+            "groups": [],
+            "complete_any": null,
+            "complete_nonspace": null
+          },
+          "same_messages_as_top5": true
+        },
+        "neighbor5": {
+          "sufficient": false,
+          "coverage": {
+            "groups": [],
+            "complete_any": null,
+            "complete_nonspace": null
+          },
+          "same_messages_as_top5": false
+        },
+        "top7": {
+          "sufficient": false,
+          "coverage": {
+            "groups": [],
+            "complete_any": null,
+            "complete_nonspace": null
+          },
+          "same_messages_as_top5": false
+        }
+      }
+    },
+    "next024": {
+      "corpus_supported": false,
+      "arms": {
+        "top5": {
+          "sufficient": false,
+          "coverage": {
+            "groups": [],
+            "complete_any": null,
+            "complete_nonspace": null
+          },
+          "same_messages_as_top5": true
+        },
+        "neighbor5": {
+          "sufficient": false,
+          "coverage": {
+            "groups": [],
+            "complete_any": null,
+            "complete_nonspace": null
+          },
+          "same_messages_as_top5": false
+        },
+        "top7": {
+          "sufficient": false,
+          "coverage": {
+            "groups": [],
+            "complete_any": null,
+            "complete_nonspace": null
+          },
+          "same_messages_as_top5": false
+        }
+      }
+    }
+  }
+}

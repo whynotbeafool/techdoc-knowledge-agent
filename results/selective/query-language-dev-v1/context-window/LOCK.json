@@ -1,0 +1,14 @@
+{
+  "design_commit": "9db5f2a",
+  "development_questions": 21,
+  "generation_calls": 0,
+  "sha256": {
+    "results/selective/query-language-dev-v1/context-window/packets.jsonl": "bff0641689154ef212a9b701a46aa7c7e28e3f598314a68cdd94456d6ba5e972",
+    "results/selective/query-language-dev-v1/context-window/manifest.json": "3033c232a780b905845408d13c1c8469d8570d7eeb96a5c96e8dc693c82627cd",
+    "results/selective/query-language-dev-v1/context-window/assessment.json": "ae1d2ccb3c8b4ed541bedd8bf3c5dda9003dcddd1edbafbd2bdf5e9b7fe69ac5",
+    "results/selective/query-language-dev-v1/context-window/context-review.jsonl": "a4fd9c71ffd9c48c037af375fe3c79623dc67b2aed9984c26548749b8160854f",
+    "research/query-language-dev-v1/CONTEXT_WINDOW.md": "ee1c316fbd6560e604e9d4bed1d98fc0f626db8dd86a8e8f3f28ca6bf52effc1",
+    "research/query-language-dev-v1/CONTEXT_WINDOW_DESIGN.md": "edf24cbe8a0a0a9582c2b2df79907bfba2acf0d0b5c90a53d0ee6faed9798994",
+    "results/selective/query-language-dev-v1/LOCK.json": "364623232cc803fe3a7f4e5887a4e47386fb9d0b270a770b2cc2d220ef6d4ed3"
+  }
+}

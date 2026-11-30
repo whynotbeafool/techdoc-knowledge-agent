@@ -1,0 +1,59 @@
+{
+  "scope": "frozen English BM25 development queries; generator input only",
+  "development_questions": 21,
+  "generation_calls": 0,
+  "formal_test_questions_evaluated": 0,
+  "corpus": {
+    "rag_paper@v1": "sha256:83e663b687893f552ab75710cc7748dc6c0d2b3697c4b669a9f1903497c86a4f",
+    "autonomous_driving_survey@v1": "sha256:96906840430aba16dfc784b7b947715127396f7f3d07067d119b3633778a49f8",
+    "fastapi_first_steps@v1": "sha256:6e909cc5cf438740cdc71dad49b8e2a513865a9c9c609b1944fe3de080ea081c",
+    "kubernetes_overview@v1": "sha256:4caf1cd3bfe590d9eb75d513d2024081338dc48523f81f9e06e3208e749f3c8c",
+    "pep8@v2": "sha256:5398fae01e6df3757181e63c79f12749336c89c7ca5728534174109e243a8833"
+  },
+  "retrieval_baseline": {
+    "method": "bm25",
+    "top_k": 5,
+    "chunk_size": 800,
+    "k1": 1.5,
+    "b": 0.75
+  },
+  "generator_settings": {
+    "provider": "deepseek",
+    "endpoint": "https://api.deepseek.com",
+    "requested_model": "deepseek-flash",
+    "thinking": "disabled",
+    "temperature": 0.2,
+    "max_input_tokens": 4096,
+    "max_output_tokens": 512,
+    "tokenizer_id": "deepseek-recipe/8cadfede7063c896b944e7bae05daa3549ae97ea/v41/81f64d1248a68ce3663e07ab3ee48b851e5df0e32d27cb98e4c9a268151e8d99"
+  },
+  "token_counts_verified": true,
+  "input_tokens": {
+    "top5": {
+      "sum": 22682,
+      "min": 954,
+      "max": 1211
+    },
+    "neighbor5": {
+      "sum": 22889,
+      "min": 926,
+      "max": 1211
+    },
+    "top7": {
+      "sum": 30856,
+      "min": 1285,
+      "max": 1672
+    }
+  },
+  "inputs_sha256": {
+    "research/query-language-dev-v1/queries.en.jsonl": "cebd1283bf3ac950df9de97f364455abae280e53d02f14496bfcfe956d868cf1",
+    "results/selective/reviewed-dev-v1/requests/split.jsonl": "0353e4f2d67f9529f097b967631ea6bab3028df41f9e425660d5a9ceb90f08fb",
+    "results/selective/query-language-dev-v1/paired-rankings.jsonl": "fd2d539d2809a3554da5a629c121b0e8b3cc7ebf8b8b9e98720e06f657e49d01",
+    "results/selective/query-language-dev-v1/en-messages.jsonl": "04195ccd7cdc93374ac0043e25ba4d96283c3e8f6b8d9891d790e1cc6e74ac43",
+    "results/selective/query-language-dev-v1/input-tokens.jsonl": "38043b12e22bdf59a5ebe370a6cdb18d700d1e342d4f3cccdaa81bc59f4b7810",
+    "results/selective/query-language-dev-v1/rank-manifest.json": "7e10ac87c576925e03df2bc17ff05a8c733e2ed2961afae61c152d39f3a1b5bb"
+  },
+  "sha256": {
+    "packets.jsonl": "bff0641689154ef212a9b701a46aa7c7e28e3f598314a68cdd94456d6ba5e972"
+  }
+}
