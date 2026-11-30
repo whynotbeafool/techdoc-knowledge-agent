@@ -1,0 +1,119 @@
+{
+  "retrieval_commit": "145292a47ba82076742583ff4a051398ac9033ad",
+  "config": {
+    "provider": "deepseek",
+    "requested_model": "deepseek-flash",
+    "endpoint": "https://api.deepseek.com",
+    "approval_reference": "user-requested-21-English-retrieval-generations-20261130",
+    "max_calls": 21,
+    "tokenizer_id": "deepseek-recipe/8cadfede7063c896b944e7bae05daa3549ae97ea/v41/81f64d1248a68ce3663e07ab3ee48b851e5df0e32d27cb98e4c9a268151e8d99",
+    "max_input_tokens": 4096,
+    "max_output_tokens": 512,
+    "temperature": 0.2,
+    "thinking": "disabled",
+    "currency": "CNY",
+    "input_price_per_million": "2",
+    "output_price_per_million": "8",
+    "cost_limit": "0.26",
+    "price_reference": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/ 2026-11-30"
+  },
+  "modes": {
+    "generate": "A, every frozen dev question once",
+    "auto_retries": 0
+  },
+  "requests": {
+    "next001": {
+      "request_sha256": "d15d453ab992bcbc622e0cfbacb265510350ac4a10396da9925c4aafb83349d4",
+      "input_tokens": 1092
+    },
+    "next002": {
+      "request_sha256": "879b7e41ca4c77ab684296daa8bc4d2e006a14589ad1fa3473fd7b6c0d24032f",
+      "input_tokens": 1029
+    },
+    "next003": {
+      "request_sha256": "8fb1b2f764e68dcdc9b237eae036a820535991951b038b6f02e1fb8b808e0f74",
+      "input_tokens": 1116
+    },
+    "next005": {
+      "request_sha256": "dee7205e8e3670408fef03eeaa3fee83a28ad59a4f3ba336b8664d147cb6985a",
+      "input_tokens": 981
+    },
+    "next006": {
+      "request_sha256": "dd04c00ad929422feba11e09c184fb4b1a07b84f892bb6a325833a038c9f0a04",
+      "input_tokens": 1058
+    },
+    "next007": {
+      "request_sha256": "342bde7d92e173fca5a946502bbbb06d8baf23b0980b6b6b7cc2a1b5c16d2b0e",
+      "input_tokens": 1018
+    },
+    "next008": {
+      "request_sha256": "0fbed8b02625c8891532d5cb94b33c40395c2bdcf229f7fab50c43b639b3a0f2",
+      "input_tokens": 954
+    },
+    "next009": {
+      "request_sha256": "9a5e19396b0d5fb811d3fa1d50fb54e020d95aaaf857c893ad9d300fc1542bf4",
+      "input_tokens": 1109
+    },
+    "next011": {
+      "request_sha256": "097a4220b5d32a4b4dc55ef7abff8567ffb22c72bea4aa1af1e1dbf5059a0c8e",
+      "input_tokens": 1182
+    },
+    "next012": {
+      "request_sha256": "5163e79c530c472280435fee2509fa2547206fdd173bce600496e51b32bef003",
+      "input_tokens": 1136
+    },
+    "next013": {
+      "request_sha256": "009fd96bd97209932658739e59ac7a983f8ae986b2e3dd7e9c808a2dbda592c0",
+      "input_tokens": 1092
+    },
+    "next014": {
+      "request_sha256": "acab843a4d9f560680b4e348150e0f469d5c86ae6437024b15b9d6f2505a7893",
+      "input_tokens": 1093
+    },
+    "next015": {
+      "request_sha256": "59cc16636cdf3ea48434f55cb52191755223783a35ee1eb92a5de87e8ae430f5",
+      "input_tokens": 1091
+    },
+    "next016": {
+      "request_sha256": "5208d5a19a395fec8e85fb1ed1b7882f756940bb4c73e9f28c9fd1f639a58acc",
+      "input_tokens": 1211
+    },
+    "next018": {
+      "request_sha256": "863a850e83ad582c12d4c5af33a9809ebbe28c035540657707286069e8df8b3f",
+      "input_tokens": 1143
+    },
+    "next019": {
+      "request_sha256": "7bd4bb44bd3b8f212bc1352cbe9a1b9b4f6a788f18aa23577169eaa7d25335a2",
+      "input_tokens": 1053
+    },
+    "next020": {
+      "request_sha256": "f222a329b7c62fdc9883bc0d87672767bda9b413a457533f93431f4921529c1b",
+      "input_tokens": 979
+    },
+    "next021": {
+      "request_sha256": "452e963d5732321c9805b7c2a36bff908f669fd9d5bd221477d680e43bfdfb7f",
+      "input_tokens": 1032
+    },
+    "next022": {
+      "request_sha256": "7847455e6af36e0cf8b97b655bd08a7ae271a6480ac8b9750f240c7a4b392c05",
+      "input_tokens": 1164
+    },
+    "next023": {
+      "request_sha256": "d0fac01558bdfbfee1436f9a2821aeaec6ca56916b283063f0aaf525c470f717",
+      "input_tokens": 1138
+    },
+    "next024": {
+      "request_sha256": "817a93c45ab97056db0bbe81f4639a6474dad09dfaf1f51fed65da2ca31c8bf0",
+      "input_tokens": 1011
+    }
+  },
+  "sha256_lf": {
+    "results/selective/query-language-dev-v1/LOCK.json": "364623232cc803fe3a7f4e5887a4e47386fb9d0b270a770b2cc2d220ef6d4ed3",
+    "results/selective/reviewed-dev-v1/generation/LOCK.json": "ccc67177bcd9e0016a29a0bffc769b9714750420e155beca5924b687a544be94",
+    "research/SEMANTIC_RUBRIC.md": "1c62f2b80d4b4ca3099ca0f5caf790c1d8367375ee160b4c9195a7f3369c22ae",
+    "research/query-language-dev-v1/GENERATION_DESIGN.md": "70b436e755d1b1251fbea86315dec260a61c9f15a66ba1689669787b9ebf2b0c",
+    "scripts/collect_paired_dev.py": "3435be2374e195e3a8308885e8e03bfc81dbac572b413ed1afb606b632f4adc4",
+    "backend/app/evaluation/collection.py": "cb6f9d5e6e19721596b2018211435ca59c6de6f95c3896c160cc1b8635212b5b",
+    "backend/app/evaluation/deepseek_transport.py": "9539d957ba80dd840de6bee2dbed5bd1b160fb9187495af00ac40fcb2ef08073"
+  }
+}
