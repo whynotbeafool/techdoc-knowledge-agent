@@ -1,0 +1,22 @@
+{
+  "cache_commit": "69aa043749fcc30e48b9af3f3da0929279fa444e",
+  "scope": "paired offline policy replay on the fixed 21 development questions",
+  "generation_calls_this_replay": 0,
+  "heldout_questions_replayed": 0,
+  "chinese_replay_byte_reproduction": true,
+  "verified_B_and_C_candidates": {
+    "zh": 102,
+    "en": 138
+  },
+  "sha256": {
+    "results/selective/reviewed-dev-v1/generation/LOCK.json": "ccc67177bcd9e0016a29a0bffc769b9714750420e155beca5924b687a544be94",
+    "results/selective/query-language-dev-v1/generation/LOCK.json": "3aa796fd34f3cc879dae8d73ec42c57aefbfe5ab517f553a2146b22593580d70",
+    "results/selective/reviewed-dev-v1/requests/split.jsonl": "0353e4f2d67f9529f097b967631ea6bab3028df41f9e425660d5a9ceb90f08fb",
+    "results/selective/reviewed-dev-v1/generation/dev-replay.json": "ecd8caec0aae39785de917d3ecb6b713e08bfd38e9bad92f3767b0c2068bc10c",
+    "results/selective/query-language-dev-v1/replay/dev-replay.json": "063671d2b0cd2578a35b261bc0d9b6edd568b8c61a9942e451bcd2528807faf1",
+    "results/selective/query-language-dev-v1/replay/comparison.json": "7bb2bce34c32d112ea3258f331af785d90de43ddcb7c179d2eaa96edfe52a6ff",
+    "scripts/compare_dev_replays.py": "6093813b05025ae2aaf4147a2a50b424a2634df4f73d07075b789559ca9b01be",
+    "research/query-language-dev-v1/REPLAY.md": "f8a986d33ca5b6732fadc2667d6beae0f1a846c080141236fbfc4507c91163e2",
+    "research/PROTOCOL.md": "4160363a99be3785a042476e5bf7b8598378bd235b2b40388d797eeee6d9e922"
+  }
+}
