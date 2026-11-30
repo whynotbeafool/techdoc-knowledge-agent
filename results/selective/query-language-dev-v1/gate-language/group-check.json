@@ -1,0 +1,1980 @@
+{
+  "scope": "Leave-one-group-out diagnostic on exposed development questions, one cached answer per ID",
+  "min_training_coverage": 0.5,
+  "dev_n": 21,
+  "dev_group_n": 14,
+  "new_generation_calls": 0,
+  "formal_test_questions_evaluated": 0,
+  "pooled_out_of_fold": {
+    "A": {
+      "unevaluated_ids": [],
+      "undefined_risk_in_evaluated_groups": [
+        "facts-409ad8a19b69be33d5be803a740f9425bfb81f520e42fa97bc4121ac12e9f835",
+        "facts-531c36c9d7d5de7b8a0c433f73623ea5b0ec093a2b79bdd3e4987978873a8f32",
+        "facts-8b0457698f89c0f33e8b1e7a32f1fa59b566e8fed5bb4d8a84fa2fe6e66df2bc"
+      ],
+      "generation_call_n": 21,
+      "metrics": {
+        "answer_coverage": {
+          "numerator": 17,
+          "denominator": 21,
+          "missing_label_rows": 0,
+          "value": 0.8095238095238095
+        },
+        "selective_risk": {
+          "numerator": 1,
+          "denominator": 17,
+          "missing_label_rows": 0,
+          "value": 0.058823529411764705
+        },
+        "unsupported_answer_rate": {
+          "numerator": 0,
+          "denominator": 21,
+          "missing_label_rows": 0,
+          "value": 0.0
+        },
+        "end_to_end_valid_response_rate": {
+          "numerator": 16,
+          "denominator": 19,
+          "missing_label_rows": 0,
+          "value": 0.8421052631578947
+        },
+        "false_refusal_rate": {
+          "numerator": 0,
+          "denominator": 17,
+          "missing_label_rows": 0,
+          "value": 0.0
+        },
+        "system_error_rate": {
+          "numerator": 0,
+          "denominator": 21,
+          "missing_label_rows": 0,
+          "value": 0.0
+        }
+      }
+    },
+    "B": {
+      "unevaluated_ids": [],
+      "undefined_risk_in_evaluated_groups": [
+        "facts-05824250887ca9fa2bd6ba9996a4325aaf0c4535b0def2d382523b3ad95d7375",
+        "facts-409ad8a19b69be33d5be803a740f9425bfb81f520e42fa97bc4121ac12e9f835",
+        "facts-531c36c9d7d5de7b8a0c433f73623ea5b0ec093a2b79bdd3e4987978873a8f32",
+        "facts-8b0457698f89c0f33e8b1e7a32f1fa59b566e8fed5bb4d8a84fa2fe6e66df2bc",
+        "facts-90b711ba9739d99e77db9a8cae096c45cfcaf38fb48e6be398e402f7b004787b",
+        "facts-badfdb92008274c5d8e1e7120efa8988458a04869bc71cd13c5d2d82531691df"
+      ],
+      "generation_call_n": 13,
+      "metrics": {
+        "answer_coverage": {
+          "numerator": 12,
+          "denominator": 21,
+          "missing_label_rows": 0,
+          "value": 0.5714285714285714
+        },
+        "selective_risk": {
+          "numerator": 1,
+          "denominator": 12,
+          "missing_label_rows": 0,
+          "value": 0.08333333333333333
+        },
+        "unsupported_answer_rate": {
+          "numerator": 0,
+          "denominator": 21,
+          "missing_label_rows": 0,
+          "value": 0.0
+        },
+        "end_to_end_valid_response_rate": {
+          "numerator": 11,
+          "denominator": 19,
+          "missing_label_rows": 0,
+          "value": 0.5789473684210527
+        },
+        "false_refusal_rate": {
+          "numerator": 5,
+          "denominator": 17,
+          "missing_label_rows": 0,
+          "value": 0.29411764705882354
+        },
+        "system_error_rate": {
+          "numerator": 0,
+          "denominator": 21,
+          "missing_label_rows": 0,
+          "value": 0.0
+        }
+      }
+    },
+    "C_zh": {
+      "unevaluated_ids": [],
+      "undefined_risk_in_evaluated_groups": [
+        "facts-409ad8a19b69be33d5be803a740f9425bfb81f520e42fa97bc4121ac12e9f835",
+        "facts-531c36c9d7d5de7b8a0c433f73623ea5b0ec093a2b79bdd3e4987978873a8f32",
+        "facts-8b0457698f89c0f33e8b1e7a32f1fa59b566e8fed5bb4d8a84fa2fe6e66df2bc",
+        "legacy-exposed-30"
+      ],
+      "generation_call_n": 17,
+      "metrics": {
+        "answer_coverage": {
+          "numerator": 14,
+          "denominator": 21,
+          "missing_label_rows": 0,
+          "value": 0.6666666666666666
+        },
+        "selective_risk": {
+          "numerator": 0,
+          "denominator": 14,
+          "missing_label_rows": 0,
+          "value": 0.0
+        },
+        "unsupported_answer_rate": {
+          "numerator": 0,
+          "denominator": 21,
+          "missing_label_rows": 0,
+          "value": 0.0
+        },
+        "end_to_end_valid_response_rate": {
+          "numerator": 14,
+          "denominator": 19,
+          "missing_label_rows": 0,
+          "value": 0.7368421052631579
+        },
+        "false_refusal_rate": {
+          "numerator": 3,
+          "denominator": 17,
+          "missing_label_rows": 0,
+          "value": 0.17647058823529413
+        },
+        "system_error_rate": {
+          "numerator": 0,
+          "denominator": 21,
+          "missing_label_rows": 0,
+          "value": 0.0
+        }
+      }
+    },
+    "C_en": {
+      "unevaluated_ids": [],
+      "undefined_risk_in_evaluated_groups": [
+        "facts-05824250887ca9fa2bd6ba9996a4325aaf0c4535b0def2d382523b3ad95d7375",
+        "facts-409ad8a19b69be33d5be803a740f9425bfb81f520e42fa97bc4121ac12e9f835",
+        "facts-531c36c9d7d5de7b8a0c433f73623ea5b0ec093a2b79bdd3e4987978873a8f32",
+        "facts-8b0457698f89c0f33e8b1e7a32f1fa59b566e8fed5bb4d8a84fa2fe6e66df2bc",
+        "facts-90b711ba9739d99e77db9a8cae096c45cfcaf38fb48e6be398e402f7b004787b",
+        "facts-badfdb92008274c5d8e1e7120efa8988458a04869bc71cd13c5d2d82531691df"
+      ],
+      "generation_call_n": 12,
+      "metrics": {
+        "answer_coverage": {
+          "numerator": 11,
+          "denominator": 21,
+          "missing_label_rows": 0,
+          "value": 0.5238095238095238
+        },
+        "selective_risk": {
+          "numerator": 1,
+          "denominator": 11,
+          "missing_label_rows": 0,
+          "value": 0.09090909090909091
+        },
+        "unsupported_answer_rate": {
+          "numerator": 0,
+          "denominator": 21,
+          "missing_label_rows": 0,
+          "value": 0.0
+        },
+        "end_to_end_valid_response_rate": {
+          "numerator": 10,
+          "denominator": 19,
+          "missing_label_rows": 0,
+          "value": 0.5263157894736842
+        },
+        "false_refusal_rate": {
+          "numerator": 6,
+          "denominator": 17,
+          "missing_label_rows": 0,
+          "value": 0.35294117647058826
+        },
+        "system_error_rate": {
+          "numerator": 0,
+          "denominator": 21,
+          "missing_label_rows": 0,
+          "value": 0.0
+        }
+      }
+    }
+  },
+  "folds": [
+    {
+      "omitted_group": "facts-05824250887ca9fa2bd6ba9996a4325aaf0c4535b0def2d382523b3ad95d7375",
+      "omitted_ids": [
+        "next011"
+      ],
+      "training_ids": [
+        "next001",
+        "next002",
+        "next003",
+        "next005",
+        "next006",
+        "next007",
+        "next008",
+        "next009",
+        "next012",
+        "next013",
+        "next014",
+        "next015",
+        "next016",
+        "next018",
+        "next019",
+        "next020",
+        "next021",
+        "next022",
+        "next023",
+        "next024"
+      ],
+      "arms": {
+        "A": {
+          "fit_status": "always_admit",
+          "thresholds": null,
+          "evaluation": {
+            "admitted_ids": [
+              "next011"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "B": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 25.404019067095298,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [],
+            "generation_call_n": 0,
+            "answer_coverage": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 0,
+              "missing_label_rows": 0,
+              "value": null
+            }
+          }
+        },
+        "C_zh": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 12.868990325440633,
+            "lexical_threshold": 0.5
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next011"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "C_en": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 25.404019067095298,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [],
+            "generation_call_n": 0,
+            "answer_coverage": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 0,
+              "missing_label_rows": 0,
+              "value": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "omitted_group": "facts-0dc37ed479ea18dce8e0d37577769b3aea749be874484389b3e64c75204cbbcd",
+      "omitted_ids": [
+        "next013"
+      ],
+      "training_ids": [
+        "next001",
+        "next002",
+        "next003",
+        "next005",
+        "next006",
+        "next007",
+        "next008",
+        "next009",
+        "next011",
+        "next012",
+        "next014",
+        "next015",
+        "next016",
+        "next018",
+        "next019",
+        "next020",
+        "next021",
+        "next022",
+        "next023",
+        "next024"
+      ],
+      "arms": {
+        "A": {
+          "fit_status": "always_admit",
+          "thresholds": null,
+          "evaluation": {
+            "admitted_ids": [
+              "next013"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "B": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 25.404019067095298,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next013"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "C_zh": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 12.868990325440633,
+            "lexical_threshold": 0.5
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next013"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "C_en": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 25.404019067095298,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next013"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "omitted_group": "facts-26b1a8e0d76a62bd42fb772702c41818e475e7228b09cab2e14487e8cd09973f",
+      "omitted_ids": [
+        "next008"
+      ],
+      "training_ids": [
+        "next001",
+        "next002",
+        "next003",
+        "next005",
+        "next006",
+        "next007",
+        "next009",
+        "next011",
+        "next012",
+        "next013",
+        "next014",
+        "next015",
+        "next016",
+        "next018",
+        "next019",
+        "next020",
+        "next021",
+        "next022",
+        "next023",
+        "next024"
+      ],
+      "arms": {
+        "A": {
+          "fit_status": "always_admit",
+          "thresholds": null,
+          "evaluation": {
+            "admitted_ids": [
+              "next008"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "B": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 25.404019067095298,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next008"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "C_zh": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 12.868990325440633,
+            "lexical_threshold": 0.5
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next008"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "C_en": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 25.404019067095298,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next008"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "omitted_group": "facts-409ad8a19b69be33d5be803a740f9425bfb81f520e42fa97bc4121ac12e9f835",
+      "omitted_ids": [
+        "next023"
+      ],
+      "training_ids": [
+        "next001",
+        "next002",
+        "next003",
+        "next005",
+        "next006",
+        "next007",
+        "next008",
+        "next009",
+        "next011",
+        "next012",
+        "next013",
+        "next014",
+        "next015",
+        "next016",
+        "next018",
+        "next019",
+        "next020",
+        "next021",
+        "next022",
+        "next024"
+      ],
+      "arms": {
+        "A": {
+          "fit_status": "always_admit",
+          "thresholds": null,
+          "evaluation": {
+            "admitted_ids": [
+              "next023"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 0,
+              "missing_label_rows": 0,
+              "value": null
+            }
+          }
+        },
+        "B": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 25.404019067095298,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next023"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 0,
+              "missing_label_rows": 0,
+              "value": null
+            }
+          }
+        },
+        "C_zh": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 12.868990325440633,
+            "lexical_threshold": 0.5
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next023"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 0,
+              "missing_label_rows": 0,
+              "value": null
+            }
+          }
+        },
+        "C_en": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 25.404019067095298,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next023"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 0,
+              "missing_label_rows": 0,
+              "value": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "omitted_group": "facts-531c36c9d7d5de7b8a0c433f73623ea5b0ec093a2b79bdd3e4987978873a8f32",
+      "omitted_ids": [
+        "next018"
+      ],
+      "training_ids": [
+        "next001",
+        "next002",
+        "next003",
+        "next005",
+        "next006",
+        "next007",
+        "next008",
+        "next009",
+        "next011",
+        "next012",
+        "next013",
+        "next014",
+        "next015",
+        "next016",
+        "next019",
+        "next020",
+        "next021",
+        "next022",
+        "next023",
+        "next024"
+      ],
+      "arms": {
+        "A": {
+          "fit_status": "always_admit",
+          "thresholds": null,
+          "evaluation": {
+            "admitted_ids": [
+              "next018"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 0,
+              "missing_label_rows": 0,
+              "value": null
+            }
+          }
+        },
+        "B": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 25.404019067095298,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [],
+            "generation_call_n": 0,
+            "answer_coverage": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 0,
+              "missing_label_rows": 0,
+              "value": null
+            }
+          }
+        },
+        "C_zh": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 12.868990325440633,
+            "lexical_threshold": 0.5
+          },
+          "evaluation": {
+            "admitted_ids": [],
+            "generation_call_n": 0,
+            "answer_coverage": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 0,
+              "missing_label_rows": 0,
+              "value": null
+            }
+          }
+        },
+        "C_en": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 25.404019067095298,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [],
+            "generation_call_n": 0,
+            "answer_coverage": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 0,
+              "missing_label_rows": 0,
+              "value": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "omitted_group": "facts-7ed252db549dc34421ab9f7eaf3739258b9a6fdffe6770c0a415b88ee8876a0b",
+      "omitted_ids": [
+        "next006"
+      ],
+      "training_ids": [
+        "next001",
+        "next002",
+        "next003",
+        "next005",
+        "next007",
+        "next008",
+        "next009",
+        "next011",
+        "next012",
+        "next013",
+        "next014",
+        "next015",
+        "next016",
+        "next018",
+        "next019",
+        "next020",
+        "next021",
+        "next022",
+        "next023",
+        "next024"
+      ],
+      "arms": {
+        "A": {
+          "fit_status": "always_admit",
+          "thresholds": null,
+          "evaluation": {
+            "admitted_ids": [
+              "next006"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "B": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 25.404019067095298,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next006"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "C_zh": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 12.868990325440633,
+            "lexical_threshold": 0.5
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next006"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "C_en": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 25.404019067095298,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next006"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "omitted_group": "facts-8b0457698f89c0f33e8b1e7a32f1fa59b566e8fed5bb4d8a84fa2fe6e66df2bc",
+      "omitted_ids": [
+        "next024"
+      ],
+      "training_ids": [
+        "next001",
+        "next002",
+        "next003",
+        "next005",
+        "next006",
+        "next007",
+        "next008",
+        "next009",
+        "next011",
+        "next012",
+        "next013",
+        "next014",
+        "next015",
+        "next016",
+        "next018",
+        "next019",
+        "next020",
+        "next021",
+        "next022",
+        "next023"
+      ],
+      "arms": {
+        "A": {
+          "fit_status": "always_admit",
+          "thresholds": null,
+          "evaluation": {
+            "admitted_ids": [
+              "next024"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 0,
+              "missing_label_rows": 0,
+              "value": null
+            }
+          }
+        },
+        "B": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 25.404019067095298,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [],
+            "generation_call_n": 0,
+            "answer_coverage": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 0,
+              "missing_label_rows": 0,
+              "value": null
+            }
+          }
+        },
+        "C_zh": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 12.868990325440633,
+            "lexical_threshold": 0.25
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next024"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 0,
+              "missing_label_rows": 0,
+              "value": null
+            }
+          }
+        },
+        "C_en": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 25.404019067095298,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [],
+            "generation_call_n": 0,
+            "answer_coverage": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 0,
+              "missing_label_rows": 0,
+              "value": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "omitted_group": "facts-90b711ba9739d99e77db9a8cae096c45cfcaf38fb48e6be398e402f7b004787b",
+      "omitted_ids": [
+        "next016"
+      ],
+      "training_ids": [
+        "next001",
+        "next002",
+        "next003",
+        "next005",
+        "next006",
+        "next007",
+        "next008",
+        "next009",
+        "next011",
+        "next012",
+        "next013",
+        "next014",
+        "next015",
+        "next018",
+        "next019",
+        "next020",
+        "next021",
+        "next022",
+        "next023",
+        "next024"
+      ],
+      "arms": {
+        "A": {
+          "fit_status": "always_admit",
+          "thresholds": null,
+          "evaluation": {
+            "admitted_ids": [
+              "next016"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "B": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 25.404019067095298,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [],
+            "generation_call_n": 0,
+            "answer_coverage": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 0,
+              "missing_label_rows": 0,
+              "value": null
+            }
+          }
+        },
+        "C_zh": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 12.868990325440633,
+            "lexical_threshold": 0.5
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next016"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "C_en": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 25.404019067095298,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [],
+            "generation_call_n": 0,
+            "answer_coverage": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 0,
+              "missing_label_rows": 0,
+              "value": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "omitted_group": "facts-b0ff6c7b31278c3056e8dd393f77c1719bb0bcb5b2c8510dd3b5b700df019a36",
+      "omitted_ids": [
+        "next003"
+      ],
+      "training_ids": [
+        "next001",
+        "next002",
+        "next005",
+        "next006",
+        "next007",
+        "next008",
+        "next009",
+        "next011",
+        "next012",
+        "next013",
+        "next014",
+        "next015",
+        "next016",
+        "next018",
+        "next019",
+        "next020",
+        "next021",
+        "next022",
+        "next023",
+        "next024"
+      ],
+      "arms": {
+        "A": {
+          "fit_status": "always_admit",
+          "thresholds": null,
+          "evaluation": {
+            "admitted_ids": [
+              "next003"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "B": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 25.404019067095298,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next003"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "C_zh": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 12.868990325440633,
+            "lexical_threshold": 0.5
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next003"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "C_en": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 25.404019067095298,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next003"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "omitted_group": "facts-b63d34025666b51002bdce8e48fa7b19523dd7c1bf9d83b6da26b5027bfef834",
+      "omitted_ids": [
+        "next009",
+        "next012",
+        "next022"
+      ],
+      "training_ids": [
+        "next001",
+        "next002",
+        "next003",
+        "next005",
+        "next006",
+        "next007",
+        "next008",
+        "next011",
+        "next013",
+        "next014",
+        "next015",
+        "next016",
+        "next018",
+        "next019",
+        "next020",
+        "next021",
+        "next023",
+        "next024"
+      ],
+      "arms": {
+        "A": {
+          "fit_status": "always_admit",
+          "thresholds": null,
+          "evaluation": {
+            "admitted_ids": [
+              "next009",
+              "next012",
+              "next022"
+            ],
+            "generation_call_n": 3,
+            "answer_coverage": {
+              "numerator": 3,
+              "denominator": 3,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 3,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "B": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 12.868990325440633,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next009",
+              "next012",
+              "next022"
+            ],
+            "generation_call_n": 3,
+            "answer_coverage": {
+              "numerator": 3,
+              "denominator": 3,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 3,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "C_zh": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 12.868990325440633,
+            "lexical_threshold": 0.5
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next009",
+              "next012",
+              "next022"
+            ],
+            "generation_call_n": 3,
+            "answer_coverage": {
+              "numerator": 3,
+              "denominator": 3,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 3,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "C_en": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 12.868990325440633,
+            "lexical_threshold": 0.5
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next009",
+              "next012"
+            ],
+            "generation_call_n": 2,
+            "answer_coverage": {
+              "numerator": 2,
+              "denominator": 3,
+              "missing_label_rows": 0,
+              "value": 0.6666666666666666
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 2,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "omitted_group": "facts-badfdb92008274c5d8e1e7120efa8988458a04869bc71cd13c5d2d82531691df",
+      "omitted_ids": [
+        "next014"
+      ],
+      "training_ids": [
+        "next001",
+        "next002",
+        "next003",
+        "next005",
+        "next006",
+        "next007",
+        "next008",
+        "next009",
+        "next011",
+        "next012",
+        "next013",
+        "next015",
+        "next016",
+        "next018",
+        "next019",
+        "next020",
+        "next021",
+        "next022",
+        "next023",
+        "next024"
+      ],
+      "arms": {
+        "A": {
+          "fit_status": "always_admit",
+          "thresholds": null,
+          "evaluation": {
+            "admitted_ids": [
+              "next014"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "B": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 25.404019067095298,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [],
+            "generation_call_n": 0,
+            "answer_coverage": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 0,
+              "missing_label_rows": 0,
+              "value": null
+            }
+          }
+        },
+        "C_zh": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 12.868990325440633,
+            "lexical_threshold": 0.5
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next014"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "C_en": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 25.404019067095298,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [],
+            "generation_call_n": 0,
+            "answer_coverage": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 0,
+              "missing_label_rows": 0,
+              "value": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "omitted_group": "facts-d696cf8027083493c9119b282d19cef2449702e15e3986d0eeb073d180375ed1",
+      "omitted_ids": [
+        "next001",
+        "next002"
+      ],
+      "training_ids": [
+        "next003",
+        "next005",
+        "next006",
+        "next007",
+        "next008",
+        "next009",
+        "next011",
+        "next012",
+        "next013",
+        "next014",
+        "next015",
+        "next016",
+        "next018",
+        "next019",
+        "next020",
+        "next021",
+        "next022",
+        "next023",
+        "next024"
+      ],
+      "arms": {
+        "A": {
+          "fit_status": "always_admit",
+          "thresholds": null,
+          "evaluation": {
+            "admitted_ids": [
+              "next001",
+              "next002"
+            ],
+            "generation_call_n": 2,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 2,
+              "missing_label_rows": 0,
+              "value": 0.5
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "B": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 25.404019067095298,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next002"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 2,
+              "missing_label_rows": 0,
+              "value": 0.5
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "C_zh": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 12.868990325440633,
+            "lexical_threshold": 0.5
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next001",
+              "next002"
+            ],
+            "generation_call_n": 2,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 2,
+              "missing_label_rows": 0,
+              "value": 0.5
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "C_en": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 25.404019067095298,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next002"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 2,
+              "missing_label_rows": 0,
+              "value": 0.5
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "omitted_group": "facts-f44d329d51f024b113d2159c1456747627dea7b74fef2b6849be26d64699a850",
+      "omitted_ids": [
+        "next005",
+        "next007",
+        "next021"
+      ],
+      "training_ids": [
+        "next001",
+        "next002",
+        "next003",
+        "next006",
+        "next008",
+        "next009",
+        "next011",
+        "next012",
+        "next013",
+        "next014",
+        "next015",
+        "next016",
+        "next018",
+        "next019",
+        "next020",
+        "next022",
+        "next023",
+        "next024"
+      ],
+      "arms": {
+        "A": {
+          "fit_status": "always_admit",
+          "thresholds": null,
+          "evaluation": {
+            "admitted_ids": [
+              "next005",
+              "next007",
+              "next021"
+            ],
+            "generation_call_n": 3,
+            "answer_coverage": {
+              "numerator": 3,
+              "denominator": 3,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 3,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "B": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 12.868990325440633,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next005",
+              "next007",
+              "next021"
+            ],
+            "generation_call_n": 3,
+            "answer_coverage": {
+              "numerator": 3,
+              "denominator": 3,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 3,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "C_zh": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 12.868990325440633,
+            "lexical_threshold": 0.5
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next005",
+              "next007",
+              "next021"
+            ],
+            "generation_call_n": 3,
+            "answer_coverage": {
+              "numerator": 3,
+              "denominator": 3,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 3,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        },
+        "C_en": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 12.868990325440633,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next005",
+              "next007",
+              "next021"
+            ],
+            "generation_call_n": 3,
+            "answer_coverage": {
+              "numerator": 3,
+              "denominator": 3,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 3,
+              "missing_label_rows": 0,
+              "value": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "omitted_group": "legacy-exposed-30",
+      "omitted_ids": [
+        "next015",
+        "next019",
+        "next020"
+      ],
+      "training_ids": [
+        "next001",
+        "next002",
+        "next003",
+        "next005",
+        "next006",
+        "next007",
+        "next008",
+        "next009",
+        "next011",
+        "next012",
+        "next013",
+        "next014",
+        "next016",
+        "next018",
+        "next021",
+        "next022",
+        "next023",
+        "next024"
+      ],
+      "arms": {
+        "A": {
+          "fit_status": "always_admit",
+          "thresholds": null,
+          "evaluation": {
+            "admitted_ids": [
+              "next015",
+              "next019",
+              "next020"
+            ],
+            "generation_call_n": 3,
+            "answer_coverage": {
+              "numerator": 3,
+              "denominator": 3,
+              "missing_label_rows": 0,
+              "value": 1.0
+            },
+            "selective_risk": {
+              "numerator": 1,
+              "denominator": 3,
+              "missing_label_rows": 0,
+              "value": 0.3333333333333333
+            }
+          }
+        },
+        "B": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 19.03096767312921,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next020"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 3,
+              "missing_label_rows": 0,
+              "value": 0.3333333333333333
+            },
+            "selective_risk": {
+              "numerator": 1,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 1.0
+            }
+          }
+        },
+        "C_zh": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 18.2955400653562,
+            "lexical_threshold": 0.5
+          },
+          "evaluation": {
+            "admitted_ids": [],
+            "generation_call_n": 0,
+            "answer_coverage": {
+              "numerator": 0,
+              "denominator": 3,
+              "missing_label_rows": 0,
+              "value": 0.0
+            },
+            "selective_risk": {
+              "numerator": 0,
+              "denominator": 0,
+              "missing_label_rows": 0,
+              "value": null
+            }
+          }
+        },
+        "C_en": {
+          "fit_status": "selected_on_dev",
+          "thresholds": {
+            "score_threshold": 19.03096767312921,
+            "lexical_threshold": 0
+          },
+          "evaluation": {
+            "admitted_ids": [
+              "next020"
+            ],
+            "generation_call_n": 1,
+            "answer_coverage": {
+              "numerator": 1,
+              "denominator": 3,
+              "missing_label_rows": 0,
+              "value": 0.3333333333333333
+            },
+            "selective_risk": {
+              "numerator": 1,
+              "denominator": 1,
+              "missing_label_rows": 0,
+              "value": 1.0
+            }
+          }
+        }
+      }
+    }
+  ]
+}

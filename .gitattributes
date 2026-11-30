@@ -55,3 +55,5 @@
 /scripts/collect_paired_dev.py text eol=lf
 /scripts/compare_paired_answers.py text eol=lf
 /scripts/compare_dev_replays.py text eol=lf
+/scripts/check_gate_language.py text eol=lf
+/scripts/check_dev_gate_groups.py text eol=lf

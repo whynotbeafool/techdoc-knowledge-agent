@@ -1,0 +1,19 @@
+{
+  "input_revision": "f315a4dadeb71878c64691c7120577794b4d9221",
+  "analysis_design_commit": "3a1ac7e",
+  "development_questions": 21,
+  "development_group_folds": 14,
+  "new_generation_calls": 0,
+  "formal_test_questions_evaluated": 0,
+  "sha256": {
+    "results/selective/query-language-dev-v1/replay/LOCK.json": "3e0d32a58604fd53c810374b2930a8dd0620d021f92740e9509f0b47fdb458bc",
+    "results/selective/query-language-dev-v1/generation/LOCK.json": "3aa796fd34f3cc879dae8d73ec42c57aefbfe5ab517f553a2146b22593580d70",
+    "research/query-language-dev-v1/LOCK.json": "975a1027b83f70fe5b3cf2fcc995e4c7f34ba8c07276e4902568886220639e36",
+    "research/query-language-dev-v1/GATE_LANGUAGE_DESIGN.md": "640be467e87a25aa31260954a26a580c1190c4031792c94bd844951df6c6d8a7",
+    "research/query-language-dev-v1/GATE_LANGUAGE.md": "d158e7b6a9d741505ce5440abbd17cb6c6c57135c80f5db7243e721df25b992e",
+    "scripts/check_gate_language.py": "febd5a8800a8fed59d40a50ece81b8a0c911f654f6bd21ab2b474f42e42866af",
+    "scripts/check_dev_gate_groups.py": "9b397c2631b941602ec5d7066bb5c73bf8ef0483009badad8e6a99c91e4eb65f",
+    "results/selective/query-language-dev-v1/gate-language/ablation.json": "c62cb6913f513e22ae7abaf21834baab5306d0fc0f535d8402f6d5d9b592ace9",
+    "results/selective/query-language-dev-v1/gate-language/group-check.json": "85458b5982a287cfb69ad56332e9edebbeee27e3c9a4010277e58b3ff714c7d3"
+  }
+}
