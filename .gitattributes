@@ -52,3 +52,5 @@
 /research/query-language-dev-v1/** text eol=lf
 /scripts/compare_query_languages.py text eol=lf
 /scripts/score_query_languages.py text eol=lf
+/scripts/collect_paired_dev.py text eol=lf
+/scripts/compare_paired_answers.py text eol=lf

@@ -1,0 +1,22 @@
+{
+  "pre_generation_commit": "0a0a443bd044ca69b364e408cd5f48c60f073ef4",
+  "scope": "21 paired development responses with a previously archived Chinese control",
+  "english_authorized_calls": 21,
+  "english_journal_attempts": 21,
+  "verified_outbound_payloads": 21,
+  "heldout_calls": 0,
+  "sha256": {
+    "results/selective/query-language-dev-v1/LOCK.json": "364623232cc803fe3a7f4e5887a4e47386fb9d0b270a770b2cc2d220ef6d4ed3",
+    "results/selective/reviewed-dev-v1/generation/LOCK.json": "ccc67177bcd9e0016a29a0bffc769b9714750420e155beca5924b687a544be94",
+    "results/selective/query-language-dev-v1/generation/run-manifest.json": "3a14d3372c2cc99a7b7099f967bd946fa45938f07a4b411878f58ff20c9ab6b1",
+    "results/selective/query-language-dev-v1/generation/cache-01.jsonl": "de6b3a84c654adc4c2afe3c30127e4d69ac3bf75f716989faec347455bf1dff3",
+    "results/selective/query-language-dev-v1/generation/cache-21.jsonl": "839601efb0370943401f8c1d3bd7b11ddb4b75f1d1bbe07a9feece8128cd24db",
+    "results/selective/query-language-dev-v1/generation/response-review.jsonl": "13d8761d25114407e1bc141137bb9870279e2e221aaf738cf34a9e95e437f4de",
+    "results/selective/query-language-dev-v1/generation/comparison/paired-answers.jsonl": "ceb134fe2ff52904654d973469ed563b5cddc8fba139bd0955c8ed99c1885b0d",
+    "results/selective/query-language-dev-v1/generation/comparison/summary.json": "a820da40134c33b155209d6da1a91a5980f40e3c1534af4f97a74a2b2514b713",
+    "research/query-language-dev-v1/GENERATION_DESIGN.md": "70b436e755d1b1251fbea86315dec260a61c9f15a66ba1689669787b9ebf2b0c",
+    "research/query-language-dev-v1/GENERATION.md": "1312a6a93ee01ad34379d34c134339b3ea1e53459be92d96d0a3d40fae67a8f0",
+    "scripts/collect_paired_dev.py": "3435be2374e195e3a8308885e8e03bfc81dbac572b413ed1afb606b632f4adc4",
+    "scripts/compare_paired_answers.py": "3d9c3587383d4ea43622a8961f246701872dda28eb13f8ac2c697eba63fa62ed"
+  }
+}

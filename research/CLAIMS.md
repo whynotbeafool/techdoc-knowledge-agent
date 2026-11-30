@@ -7,7 +7,8 @@
 
 | 陈述 | 状态 | 支持证据与限制 |
 |---|---|---|
-| 在 19 道语料支持的开发题中，固定英文译文使 BM25 Top-5 上下文充分数从 8 增至 17 | 开发集配对观察 | 同一 AI 助手逐题审阅，9 道改善、0 道退化，回答质量和留出测试集表现待验证。[逐题证据与条件](query-language-dev-v1/RESULTS.md) |
+| 相同生成设置下，21 道开发题的纯拒答从 12 道降到 4 道，19 道语料支持题的完整有效回答从 8 道增到 16 道 | 每个条件下每题一次真实生成 | 两组各有 1 道实质作答缺项。AI 探索性逐题审阅，next020 的真实感限定影响完整性判定。[配对原始回答与核查](query-language-dev-v1/GENERATION.md) |
+| 在 19 道语料支持的开发题中，固定英文译文使 BM25 Top-5 上下文充分数从 8 增至 17 | 开发集配对观察 | 同一 AI 助手逐题审阅，9 道改善、0 道退化，留出测试集表现仍待验证。[逐题证据与条件](query-language-dev-v1/RESULTS.md) |
 | 建立冻结技术文档及字符区间证据评测流程 | 已完成 | data/corpus、data/eval、scripts/validate_eval.py；机器完整性不保证语义真值 |
 | 在 30 题开发集比较 BM25/Dense/Hybrid | 已完成 | results/runs/frozen-30-hybrid-rrf-v1.*；具体指标使用各自 cohort 分母 |
 | Hybrid 在 17 道 confirmed 可答题的原完整命中为 9/17，高于 BM25 的 8/17 | 局部观察 | docs/paper/results.md；不代表全面优于或显著提升 |

@@ -1,0 +1,243 @@
+{
+  "scope": "exposed AI-reviewed paired development observations; one response per question and arm",
+  "n": 21,
+  "corpus_supported": 19,
+  "arms": {
+    "zh": {
+      "summary": {
+        "schema_version": "selective-semantic-v1",
+        "n": 21,
+        "scope": "Requires supplied semantic judgments; no automatic correctness claims",
+        "metrics": {
+          "answer_coverage": {
+            "numerator": 9,
+            "denominator": 21,
+            "missing_label_rows": 0,
+            "value": 0.42857142857142855
+          },
+          "selective_risk": {
+            "numerator": 1,
+            "denominator": 9,
+            "missing_label_rows": 0,
+            "value": 0.1111111111111111
+          },
+          "unsupported_answer_rate": {
+            "numerator": 0,
+            "denominator": 21,
+            "missing_label_rows": 0,
+            "value": 0.0
+          },
+          "end_to_end_valid_response_rate": {
+            "numerator": 8,
+            "denominator": 19,
+            "missing_label_rows": 0,
+            "value": 0.42105263157894735
+          },
+          "false_refusal_rate": {
+            "numerator": 0,
+            "denominator": 8,
+            "missing_label_rows": 0,
+            "value": 0.0
+          },
+          "system_error_rate": {
+            "numerator": 0,
+            "denominator": 21,
+            "missing_label_rows": 0,
+            "value": 0.0
+          }
+        }
+      },
+      "behaviors": {
+        "refusal": 12,
+        "answer": 7,
+        "correction": 1,
+        "partial": 1
+      },
+      "quality_among_attempts": {
+        "correct": {
+          "numerator": 9,
+          "denominator": 9,
+          "missing_label_rows": 0,
+          "value": 1.0
+        },
+        "complete": {
+          "numerator": 8,
+          "denominator": 9,
+          "missing_label_rows": 0,
+          "value": 0.8888888888888888
+        },
+        "supported": {
+          "numerator": 9,
+          "denominator": 9,
+          "missing_label_rows": 0,
+          "value": 1.0
+        }
+      },
+      "actual_calls": 21,
+      "finish_reasons": {
+        "stop": 21
+      },
+      "returned_models": [
+        "deepseek-flash"
+      ],
+      "provider_tokens": {
+        "input_tokens": 23226,
+        "output_tokens": 1308
+      },
+      "cost_cny_peak_uncached_estimate": "0.056916"
+    },
+    "en": {
+      "summary": {
+        "schema_version": "selective-semantic-v1",
+        "n": 21,
+        "scope": "Requires supplied semantic judgments; no automatic correctness claims",
+        "metrics": {
+          "answer_coverage": {
+            "numerator": 17,
+            "denominator": 21,
+            "missing_label_rows": 0,
+            "value": 0.8095238095238095
+          },
+          "selective_risk": {
+            "numerator": 1,
+            "denominator": 17,
+            "missing_label_rows": 0,
+            "value": 0.058823529411764705
+          },
+          "unsupported_answer_rate": {
+            "numerator": 0,
+            "denominator": 21,
+            "missing_label_rows": 0,
+            "value": 0.0
+          },
+          "end_to_end_valid_response_rate": {
+            "numerator": 16,
+            "denominator": 19,
+            "missing_label_rows": 0,
+            "value": 0.8421052631578947
+          },
+          "false_refusal_rate": {
+            "numerator": 0,
+            "denominator": 17,
+            "missing_label_rows": 0,
+            "value": 0.0
+          },
+          "system_error_rate": {
+            "numerator": 0,
+            "denominator": 21,
+            "missing_label_rows": 0,
+            "value": 0.0
+          }
+        }
+      },
+      "behaviors": {
+        "answer": 14,
+        "refusal": 4,
+        "correction": 2,
+        "partial": 1
+      },
+      "quality_among_attempts": {
+        "correct": {
+          "numerator": 17,
+          "denominator": 17,
+          "missing_label_rows": 0,
+          "value": 1.0
+        },
+        "complete": {
+          "numerator": 16,
+          "denominator": 17,
+          "missing_label_rows": 0,
+          "value": 0.9411764705882353
+        },
+        "supported": {
+          "numerator": 17,
+          "denominator": 17,
+          "missing_label_rows": 0,
+          "value": 1.0
+        }
+      },
+      "actual_calls": 21,
+      "finish_reasons": {
+        "stop": 21
+      },
+      "returned_models": [
+        "deepseek-flash"
+      ],
+      "provider_tokens": {
+        "input_tokens": 22682,
+        "output_tokens": 1483
+      },
+      "cost_cny_peak_uncached_estimate": "0.057228"
+    }
+  },
+  "valid_transitions_on_supported": {
+    "gained_valid": [
+      "next006",
+      "next007",
+      "next008",
+      "next013",
+      "next015",
+      "next016",
+      "next019",
+      "next021"
+    ],
+    "lost_valid": [],
+    "valid_both": [
+      "next002",
+      "next003",
+      "next005",
+      "next009",
+      "next011",
+      "next012",
+      "next014",
+      "next022"
+    ],
+    "invalid_both": [
+      "next001",
+      "next018",
+      "next020"
+    ],
+    "unknown": []
+  },
+  "paired_behaviors_on_all": {
+    "refusal -> refusal": [
+      "next001",
+      "next018",
+      "next023",
+      "next024"
+    ],
+    "answer -> answer": [
+      "next002",
+      "next003",
+      "next005",
+      "next009",
+      "next012",
+      "next014",
+      "next022"
+    ],
+    "refusal -> correction": [
+      "next006"
+    ],
+    "refusal -> answer": [
+      "next007",
+      "next008",
+      "next013",
+      "next015",
+      "next016",
+      "next019"
+    ],
+    "correction -> correction": [
+      "next011"
+    ],
+    "refusal -> partial": [
+      "next020"
+    ],
+    "partial -> answer": [
+      "next021"
+    ]
+  },
+  "corpus_unsupported_questions": [
+    "next023",
+    "next024"
+  ]
+}
