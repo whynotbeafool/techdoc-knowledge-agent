@@ -1,0 +1,12 @@
+{
+  "baseline_commit": "0f96317676ac2480edd8cc2da0186e425333e1b3",
+  "query_count": 21,
+  "scope": "fixed_dev_retrieval_queries_before_new_rankings",
+  "sha256": {
+    "research/query-language-dev-v1/DESIGN.md": "41fef08e6c6bb6ec39b1032de9fc46c9c186c1fa5ff5015d69bb76c9e1b307bc",
+    "research/query-language-dev-v1/queries.en.jsonl": "cebd1283bf3ac950df9de97f364455abae280e53d02f14496bfcfe956d868cf1",
+    "results/selective/reviewed-dev-v1/LOCK.json": "2c762242361e48bf5b7cfd30b23b5878a9d769a46f35e2166097c9d0ad990cac",
+    "results/selective/reviewed-dev-v1/generation/run-manifest.json": "24e638bcee5b163ffe9ccfb8a047083917ab5c86672bd9b889ca38cc7175d227",
+    "research/reviewed-24-v1/LOCK.json": "a02abd1265aa09a7d64b28dff32b48a58ba59b2a0a80902d384bcb24e9d4e936"
+  }
+}

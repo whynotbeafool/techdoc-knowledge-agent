@@ -1,0 +1,21 @@
+{"question_id":"next001","query_en":"Under PEP 8, into which three groups should import statements be divided, and how should the groups be separated?"}
+{"question_id":"next002","query_en":"According to PEP 8, how should imports from the standard library, third-party libraries and the local application be ordered and grouped?"}
+{"question_id":"next003","query_en":"In PEP 8, where should module-level __all__ and __version__ appear relative to the docstring and the imports? What exception is there for __future__?"}
+{"question_id":"next005","query_en":"What two types of resource requirements does Kubernetes automatic bin packing require the user to declare, and for what purpose?"}
+{"question_id":"next006","query_en":"Can Kubernetes storage orchestration mount only public cloud storage and not local storage?"}
+{"question_id":"next007","query_en":"In Kubernetes, to which two types of objects does dual-stack support assign which versions of IP addresses?"}
+{"question_id":"next008","query_en":"In the Kubernetes overview, how do virtual machines and containers differ in the way they share an operating system?"}
+{"question_id":"next009","query_en":"Which class does the FastAPI class inherit directly from, and what functionality does that make available?"}
+{"question_id":"next011","query_en":"Does FastAPI enforce that PUT may only be used to update data? Distinguish the convention from the framework constraint."}
+{"question_id":"next012","query_en":"What path and request method does @app.get(\"/\") bind the function immediately below it to?"}
+{"question_id":"next013","query_en":"Which month's Wikipedia snapshot did the RAG experiments use, how was it split, and approximately how many documents did it yield?"}
+{"question_id":"next014","query_en":"Which library and which approximation does RAG use to build its MIPS index?"}
+{"question_id":"next015","query_en":"During RAG training, which encoders and generators are updated and which are kept fixed?"}
+{"question_id":"next016","query_en":"Which top-k values are considered during RAG training, and what data is used to select k for testing?"}
+{"question_id":"next018","query_en":"According to the survey, which three kinds of data does a dataset for offline driving evaluation need to contain?"}
+{"question_id":"next019","query_en":"Why might open-loop trajectory error penalize a valid lane change?"}
+{"question_id":"next020","query_en":"Are better open-loop results enough to establish that closed-loop driving improves, and how does the survey recommend evaluating it?"}
+{"question_id":"next021","query_en":"When planning workloads in Kubernetes, which resource requirements does automatic bin packing use to place containers? Which two types of addresses can dual-stack support assign, and to which objects?"}
+{"question_id":"next022","query_en":"When troubleshooting FastAPI routing, a developer wants to identify the framework's base class and the request handler: what does FastAPI inherit from, and what kind of request does @app.get(\"/\") match?"}
+{"question_id":"next023","query_en":"Which cloud region was the fastapi deploy example in First Steps actually deployed to? Give the region code for that deployment."}
+{"question_id":"next024","query_en":"The Kubernetes overview mentions image immutability. Based on that passage, give the full SHA-256 digest of the image; say if the information is insufficient."}
