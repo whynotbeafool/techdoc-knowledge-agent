@@ -50,3 +50,5 @@
 /research/reviewed-24-v1/** text eol=lf
 /research/review-24-* text eol=lf
 /research/query-language-dev-v1/** text eol=lf
+/scripts/compare_query_languages.py text eol=lf
+/scripts/score_query_languages.py text eol=lf

@@ -1,0 +1,67 @@
+{
+  "scheduled_dev": 21,
+  "corpus_supported": 19,
+  "no_positive_evidence_groups": [
+    "next023",
+    "next024"
+  ],
+  "sufficiency_paired_on_supported": {
+    "gain": [
+      "next006",
+      "next007",
+      "next008",
+      "next013",
+      "next015",
+      "next016",
+      "next019",
+      "next020",
+      "next021"
+    ],
+    "loss": [],
+    "both_sufficient": [
+      "next002",
+      "next003",
+      "next005",
+      "next009",
+      "next011",
+      "next012",
+      "next014",
+      "next022"
+    ],
+    "both_insufficient": [
+      "next001",
+      "next018"
+    ],
+    "unknown": []
+  },
+  "sufficient_on_supported": {
+    "zh": 8,
+    "en": 17
+  },
+  "complete_selected_groups_on_supported": {
+    "zh": {
+      "complete_any": 7,
+      "complete_nonspace": 5
+    },
+    "en": {
+      "complete_any": 16,
+      "complete_nonspace": 14
+    }
+  },
+  "empty_queries": {
+    "zh": [
+      "next018",
+      "next019",
+      "next020"
+    ],
+    "en": []
+  },
+  "remote_calls": 0,
+  "context_review_scope": "exploratory AI, baseline-exposed, development only",
+  "inputs_sha256": {
+    "rank_manifest": "7e10ac87c576925e03df2bc17ff05a8c733e2ed2961afae61c152d39f3a1b5bb",
+    "en_context_review": "8d7a5536cee11f9a799371f68cb5b99d6f5d2dd8afcf15c6721b5392aa00818c",
+    "zh_context_review": "78afdfd3f3409a7c788784ea2a38a6cfad991f8c5cd1d6c838b1c61d495a131e",
+    "dataset_lock": "a02abd1265aa09a7d64b28dff32b48a58ba59b2a0a80902d384bcb24e9d4e936"
+  }
+}

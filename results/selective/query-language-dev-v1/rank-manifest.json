@@ -1,0 +1,43 @@
+{
+  "design_lock_sha256": "975a1027b83f70fe5b3cf2fcc995e4c7f34ba8c07276e4902568886220639e36",
+  "baseline_commit": "0f96317676ac2480edd8cc2da0186e425333e1b3",
+  "question_count": 21,
+  "chunk_count": 379,
+  "corpus": {
+    "rag_paper@v1": "sha256:83e663b687893f552ab75710cc7748dc6c0d2b3697c4b669a9f1903497c86a4f",
+    "autonomous_driving_survey@v1": "sha256:96906840430aba16dfc784b7b947715127396f7f3d07067d119b3633778a49f8",
+    "fastapi_first_steps@v1": "sha256:6e909cc5cf438740cdc71dad49b8e2a513865a9c9c609b1944fe3de080ea081c",
+    "kubernetes_overview@v1": "sha256:4caf1cd3bfe590d9eb75d513d2024081338dc48523f81f9e06e3208e749f3c8c",
+    "pep8@v2": "sha256:5398fae01e6df3757181e63c79f12749336c89c7ca5728534174109e243a8833"
+  },
+  "retrieval_both_arms": {
+    "method": "bm25",
+    "top_k": 5,
+    "chunk_size": 800,
+    "k1": 1.5,
+    "b": 0.75
+  },
+  "generator_both_arms": {
+    "provider": "deepseek",
+    "endpoint": "https://api.deepseek.com",
+    "requested_model": "deepseek-flash",
+    "thinking": "disabled",
+    "temperature": 0.2,
+    "max_input_tokens": 4096,
+    "max_output_tokens": 512,
+    "tokenizer_id": "deepseek-recipe/8cadfede7063c896b944e7bae05daa3549ae97ea/v41/81f64d1248a68ce3663e07ab3ee48b851e5df0e32d27cb98e4c9a268151e8d99"
+  },
+  "template_both_arms": {
+    "system": "你是一个技术文档知识库助手。只根据下面提供的资料回答问题，不要编造资料中没有的信息。如果资料不足以回答问题，回答必须以“当前资料依据不足”开头，不要强行回答。如果问题前提与资料冲突，不要使用拒答短语；应明确纠正前提并依据资料回答。回答末尾必须列出实际引用的资料编号，例如：引用：[资料1][资料3]。",
+    "user": "资料：\n{context}\n\n问题：{question}"
+  },
+  "baseline_rankings_and_messages_verified": 21,
+  "generation_calls": 0,
+  "local_input_tokens_verified": true,
+  "ranking_source_sha256_lf": "36d5f0e07ac6f0d5f5c4b7da1aa9c964e2d5a7d9cf0d8cd36e8d341419996a01",
+  "sha256": {
+    "en-messages.jsonl": "04195ccd7cdc93374ac0043e25ba4d96283c3e8f6b8d9891d790e1cc6e74ac43",
+    "input-tokens.jsonl": "38043b12e22bdf59a5ebe370a6cdb18d700d1e342d4f3cccdaa81bc59f4b7810",
+    "paired-rankings.jsonl": "fd2d539d2809a3554da5a629c121b0e8b3cc7ebf8b8b9e98720e06f657e49d01"
+  }
+}

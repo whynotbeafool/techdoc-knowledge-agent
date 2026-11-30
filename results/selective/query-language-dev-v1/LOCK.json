@@ -1,0 +1,20 @@
+{
+  "scope": "paired BM25 query-language retrieval and generator-visible evidence on frozen development questions",
+  "query_lock_commit": "80bf6ed3dc2613e889ad3fdb9d02e04ff9768cfc",
+  "dev_questions": 21,
+  "heldout_queries": 0,
+  "generation_calls": 0,
+  "sha256": {
+    "research/query-language-dev-v1/LOCK.json": "975a1027b83f70fe5b3cf2fcc995e4c7f34ba8c07276e4902568886220639e36",
+    "research/query-language-dev-v1/RESULTS.md": "c69f83f315b4c75237ca8cab3a1db98b648bb84c66d15a6b885d442b91e0d885",
+    "scripts/compare_query_languages.py": "36d5f0e07ac6f0d5f5c4b7da1aa9c964e2d5a7d9cf0d8cd36e8d341419996a01",
+    "scripts/score_query_languages.py": "c188420ed8be7ab556e7680a21947bff88d38cdf5fd9b54fbf5537e40b7c43cd",
+    "results/selective/query-language-dev-v1/rank-manifest.json": "7e10ac87c576925e03df2bc17ff05a8c733e2ed2961afae61c152d39f3a1b5bb",
+    "results/selective/query-language-dev-v1/paired-rankings.jsonl": "fd2d539d2809a3554da5a629c121b0e8b3cc7ebf8b8b9e98720e06f657e49d01",
+    "results/selective/query-language-dev-v1/en-messages.jsonl": "04195ccd7cdc93374ac0043e25ba4d96283c3e8f6b8d9891d790e1cc6e74ac43",
+    "results/selective/query-language-dev-v1/input-tokens.jsonl": "38043b12e22bdf59a5ebe370a6cdb18d700d1e342d4f3cccdaa81bc59f4b7810",
+    "results/selective/query-language-dev-v1/en-context-review.jsonl": "8d7a5536cee11f9a799371f68cb5b99d6f5d2dd8afcf15c6721b5392aa00818c",
+    "results/selective/query-language-dev-v1/assessment/paired-evidence.jsonl": "756890a2d5faf2f2190177583fb4ac84c57c80f2a35257dc377c939994d5f5e5",
+    "results/selective/query-language-dev-v1/assessment/summary.json": "0b8ee90d39a5c75bbb07bac5cea012e8bb219158064c114454948e2fe1394149"
+  }
+}
